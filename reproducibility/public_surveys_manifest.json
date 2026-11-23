@@ -1,0 +1,618 @@
+{
+  "datasets": [
+    {
+      "description": "ANES 2020 public respondents completing pre and post election interviews. Political interest, trust, party identification and voting. Raw instrument items only; administrative weights, IDs and duplicate summary targets excluded.",
+      "domain": "politics and social trust",
+      "source_file": "anes_2020.rda",
+      "source_url": "https://github.com/tidy-survey-r/srvyrexploR/blob/main/data/anes_2020.rda",
+      "original_url": "https://electionstudies.org/data-center/2020-time-series-study/",
+      "license": "CC BY 4.0",
+      "license_url": "https://github.com/tidy-survey-r/srvyrexploR/blob/main/DESCRIPTION",
+      "permission_evidence": "The public statistical package explicitly licenses its data supplement CC BY 4.0 and states permission to distribute ANES data was obtained.",
+      "gate_evidence_url": "https://electionstudies.org/wp-content/uploads/2021/07/anes_timeseries_2020_questionnaire_20210719.pdf",
+      "gate_evidence": "V201229 asks strength only of Democratic or Republican identifiers. V201230 asks leaning of all other identifiers. V202073 asks presidential choice only when V202072 is yes. V201103 asks 2016 presidential choice after turnout. V201101 and V201102 are combined alternative wordings, with exactly one applicable answer per respondent. Source -1 is inapplicable. Other negative answer codes remain distinct explicit response categories.",
+      "sampling": "All 7453 source respondents. The original package restricts to pre and post interview completers. No outcome dependent sample selection by this benchmark.",
+      "dataset": "anes2020",
+      "rows": 7453,
+      "given": 5,
+      "predict": 16,
+      "split": {
+        "n_train": 5589,
+        "n_dev": 558,
+        "n_test": 1306
+      },
+      "split_seed": 20261114,
+      "gate_audit": {
+        "V201229": {
+          "closed_rows": 2560,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "V201230": {
+          "closed_rows": 4893,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "V202073": {
+          "closed_rows": 1501,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 4
+        },
+        "V201103": {
+          "closed_rows": 1643,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        }
+      },
+      "schema_sha256": "eb76a34d219034d45cf32ce45b860f1702a5f98ed7c6fa6bad7c84f38bdb862e",
+      "parquet_sha256": "00fb39ba27dda86c097e2614e8127b0924445d9fbb439d522eee56ed81b8f2d7",
+      "source_sha256": "931211c7bababcd189516628240a6d8f8bcd34352904d1e53aa6b5362138abdf",
+      "transformations": {},
+      "explicit_nonresponse_and_native_negative_categories": {
+        "AgeGroup": {
+          "No response": 294
+        },
+        "Education": {
+          "No response": 116
+        },
+        "RaceEth": {
+          "No response": 81
+        },
+        "Gender": {
+          "No response": 51
+        },
+        "Income7": {
+          "No response": 517
+        },
+        "V201006": {
+          "-9": 1
+        },
+        "V201023": {
+          "-1": 6961,
+          "-9": 2
+        },
+        "V201024": {
+          "-1": 7078,
+          "-9": 1
+        },
+        "V201028": {
+          "-1": 7081,
+          "-9": 1
+        },
+        "V201029": {
+          "-1": 7092,
+          "-9": 10
+        },
+        "Voted2016": {
+          "-9": 19,
+          "-8": 2
+        },
+        "V201103": {
+          "-9": 41,
+          "-8": 2
+        },
+        "V201228": {
+          "-9": 37,
+          "-8": 4,
+          "-4": 1
+        },
+        "V201229": {
+          "-9": 4
+        },
+        "V201230": {
+          "-9": 19,
+          "-8": 2
+        },
+        "V201233": {
+          "-9": 26,
+          "-8": 3
+        },
+        "V201237": {
+          "-9": 12,
+          "-8": 1
+        },
+        "V202051": {
+          "-1": 6820,
+          "-9": 4,
+          "-6": 4
+        },
+        "V202066": {
+          "-1": 372,
+          "-9": 7,
+          "-6": 4
+        },
+        "V202072": {
+          "-1": 1418,
+          "-6": 4,
+          "-9": 2
+        },
+        "V202073": {
+          "-9": 53,
+          "-6": 4
+        }
+      },
+      "publisher_imputation_flag_1_counts": {},
+      "gate_rules": {
+        "V201103": {
+          "parent": "Voted2016",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "V201229": {
+          "parent": "V201228",
+          "observed_if": [
+            "1",
+            "2"
+          ]
+        },
+        "V201230": {
+          "parent": "V201228",
+          "observed_if": [
+            "0",
+            "3",
+            "5",
+            "-4",
+            "-8",
+            "-9"
+          ]
+        },
+        "V202073": {
+          "parent": "V202072",
+          "observed_if": [
+            "1"
+          ]
+        }
+      },
+      "outputs": {
+        "schema": "anes2020/schema.json",
+        "parquet": "anes2020/respondents.parquet"
+      },
+      "data_source_tier": "public_human_microdata"
+    },
+    {
+      "description": "NHANES 2011 to2012 public raw respondents aged20 to59. Health, sleep, activity, tobacco, substance and sexual behavior questionnaire. Uses unique original respondents rather than the resampled NHANES teaching table.",
+      "domain": "health and lifestyle",
+      "source_file": "NHANESraw.rda",
+      "source_url": "https://github.com/cran/NHANES/blob/master/data/NHANESraw.rda",
+      "original_url": "https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2011",
+      "license": "GPL (>= 2), public CDC microdata",
+      "license_url": "https://github.com/cran/NHANES/blob/master/DESCRIPTION",
+      "gate_evidence_url": "https://github.com/cran/NHANES/blob/master/man/NHANES.Rd",
+      "gate_evidence": "The NHANES package explicitly says SmokeNow is asked only after Smoke100 Yes. RegularMarij follows ever marijuana use and SexAge follows ever sexual activity. Eligibility age20 to59 is fixed for the full population and all selected target modules. Missing data within open gates remain No response.",
+      "sampling": "All independent source respondents in cycle2011_12 aged20 to59, selected on given demographics before splitting. No respondent resampling or generated survey answers.",
+      "dataset": "nhanes2011_adults",
+      "rows": 3769,
+      "given": 7,
+      "predict": 22,
+      "split": {
+        "n_train": 2826,
+        "n_dev": 282,
+        "n_test": 661
+      },
+      "split_seed": 20261114,
+      "gate_audit": {
+        "SmokeNow": {
+          "closed_rows": 2286,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 6,
+          "closed_explicit_nonresponse_preserved": 0,
+          "unknown_eligibility_rows": 4,
+          "strict_gate_exceptions": 4
+        },
+        "RegularMarij": {
+          "closed_rows": 1426,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 721,
+          "closed_explicit_nonresponse_preserved": 0,
+          "unknown_eligibility_rows": 718,
+          "strict_gate_exceptions": 718
+        },
+        "SexAge": {
+          "closed_rows": 145,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 720,
+          "closed_explicit_nonresponse_preserved": 0,
+          "unknown_eligibility_rows": 717,
+          "strict_gate_exceptions": 717
+        }
+      },
+      "schema_sha256": "1188ee8b6001129d963b6a29ac07c7cd42e8e69b9930a162d3c93223b749d3d6",
+      "parquet_sha256": "483e802edd2e108aa48c399745221f3c3d5dc460d12e271aec1ab03696aebdbb",
+      "source_sha256": "f93a21ad0e492f5bc492ac5b96ac81cdb9171b190ac149981f6ce8f9ebdea2e4",
+      "transformations": {
+        "DaysPhysHlthBad": "fixed questionnaire banding",
+        "DaysMentHlthBad": "fixed questionnaire banding",
+        "SexAge": "fixed questionnaire banding"
+      },
+      "explicit_nonresponse_and_native_negative_categories": {
+        "AgeBand": {},
+        "Sex": {},
+        "Race1": {},
+        "Education": {},
+        "MaritalStatus": {
+          "No response": 2
+        },
+        "HHIncome": {
+          "No response": 369
+        },
+        "HomeOwn": {
+          "No response": 23
+        },
+        "Work": {
+          "No response": 1
+        },
+        "Diabetes": {
+          "No response": 3
+        },
+        "HealthGen": {
+          "No response": 657
+        },
+        "DaysPhysHlthBad": {
+          "No response": 659
+        },
+        "DaysMentHlthBad": {
+          "No response": 659
+        },
+        "LittleInterest": {
+          "No response": 670
+        },
+        "Depressed": {
+          "No response": 666
+        },
+        "SleepHrsNight": {
+          "No response": 8
+        },
+        "SleepTrouble": {
+          "No response": 1
+        },
+        "PhysActive": {},
+        "PhysActiveDays": {
+          "No response": 1693
+        },
+        "TVHrsDay": {
+          "No response": 2
+        },
+        "CompHrsDay": {},
+        "Alcohol12PlusYr": {
+          "No response": 660
+        },
+        "Smoke100": {
+          "No response": 4
+        },
+        "SmokeNow": {
+          "No response": 6
+        },
+        "Marijuana": {
+          "No response": 718
+        },
+        "RegularMarij": {
+          "No response": 721
+        },
+        "HardDrugs": {
+          "No response": 718
+        },
+        "SexEver": {
+          "No response": 717
+        },
+        "SameSex": {
+          "No response": 717
+        },
+        "SexAge": {
+          "No response": 720
+        }
+      },
+      "publisher_imputation_flag_1_counts": {},
+      "unknown_parent_values": {
+        "Smoke100": [
+          "No response"
+        ],
+        "Marijuana": [
+          "No response"
+        ],
+        "SexEver": [
+          "No response"
+        ]
+      },
+      "unknown_eligibility_rows": {
+        "SmokeNow": 4,
+        "RegularMarij": 718,
+        "SexAge": 717
+      },
+      "strict_gate_exceptions": {
+        "SmokeNow": 4,
+        "RegularMarij": 718,
+        "SexAge": 717
+      },
+      "unknown_eligibility_note": "A parent No response leaves eligibility unknown. The child retains its original No response rather than NA_GATED. Only an explicit substantive negative parent answer establishes a closed structural gate. The schema still states the true Yes eligibility condition; unknown eligibility is reported as a strict gate exception rather than asserted to be a structural skip.",
+      "gate_rules": {
+        "SmokeNow": {
+          "parent": "Smoke100",
+          "observed_if": [
+            "Yes"
+          ]
+        },
+        "RegularMarij": {
+          "parent": "Marijuana",
+          "observed_if": [
+            "Yes"
+          ]
+        },
+        "SexAge": {
+          "parent": "SexEver",
+          "observed_if": [
+            "Yes"
+          ]
+        }
+      },
+      "outputs": {
+        "schema": "nhanes2011_adults/schema.json",
+        "parquet": "nhanes2011_adults/respondents.parquet"
+      },
+      "data_source_tier": "public_human_microdata"
+    },
+    {
+      "description": "RECS 2020 real household questionnaire. Demographic and regional baseline predicts appliance use, energy behavior, working from home and energy insecurity. Original questionnaire skips are retained. Utility consumption estimates, replicate weights and imputation flags are excluded.",
+      "domain": "household energy and behavior",
+      "source_file": "recs_2020_raw.rda",
+      "source_data_note": "These are EIA published household microdata including publisher-imputed answers. Native Z item flags identify imputation and are counted in the manifest but are excluded from all model features. There is no explicit No response level in the selected published items. Native -2 Not applicable remains a source response inside an open documented gate; closed documented gates map it to NA_GATED. The data are real survey records, not an un-imputed raw response export.",
+      "source_url": "https://github.com/tidy-survey-r/srvyrexploR/blob/main/data/recs_2020_raw.rda",
+      "original_url": "https://www.eia.gov/consumption/residential/data/2020/index.php?view=microdata",
+      "license": "CC BY 4.0",
+      "license_url": "https://github.com/tidy-survey-r/srvyrexploR/blob/main/DESCRIPTION",
+      "gate_evidence_url": "https://www.eia.gov/consumption/residential/data/2020/index.php?view=microdata",
+      "gate_evidence": "Published source code -2 is Not applicable. Official EIA-457A pages37 to41 ask dishwasher, clothes washer and dryer batteries only when the appliance exists. DWCYCLE uses DISHWASH=1 exactly as the questionnaire states, and additional source -2 values inside this gate are preserved. Pages51 to52 ask telework equipment and days only when TELLWORK=1. Page103 asks PAYHELP only after a disconnection notice (SCALEE in1,2,3). All gates are checked against every selected row before writing.",
+      "sampling": "Fixed seed20261114 simple random sample without replacement of10000 of18496 original households. Selection is independent of answers and roles.",
+      "dataset": "recs2020",
+      "rows": 10000,
+      "given": 8,
+      "predict": 24,
+      "split": {
+        "n_train": 7500,
+        "n_dev": 750,
+        "n_test": 1750
+      },
+      "split_seed": 20261114,
+      "gate_audit": {
+        "DWASHUSE": {
+          "closed_rows": 2388,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "AGEDW": {
+          "closed_rows": 2388,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "DWCYCLE": {
+          "closed_rows": 2388,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 1275,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "TOPFRONT": {
+          "closed_rows": 1128,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "WASHLOAD": {
+          "closed_rows": 1128,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "WASHTEMP": {
+          "closed_rows": 1128,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "DRYRUSE": {
+          "closed_rows": 1262,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "AGECDRYER": {
+          "closed_rows": 1262,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "TELLDAYS": {
+          "closed_rows": 6967,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "TLDESKTOP": {
+          "closed_rows": 6967,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "TLLAPTOP": {
+          "closed_rows": 6967,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        },
+        "PAYHELP": {
+          "closed_rows": 9131,
+          "substantive_conflicts": 0,
+          "open_nonresponse_rows": 0,
+          "closed_explicit_nonresponse_preserved": 0
+        }
+      },
+      "schema_sha256": "fb12582116750d82f7b150fbd67645b615693dedf8ab9d54c976664ea81f2912",
+      "parquet_sha256": "6fcfcc40d3d0c0eae0ec1a721f4e502d92619d1982993812829b2894b7c5636d",
+      "source_sha256": "4c654e05efbb6c7941fa48f30cb7dbcb708d0f5ca5280174bb9bfbd2ccca3346",
+      "transformations": {},
+      "explicit_nonresponse_and_native_negative_categories": {
+        "AgeBand": {},
+        "HHSEX": {},
+        "EDUCATION": {},
+        "HOUSEHOLDER_RACE": {},
+        "MONEYPY": {},
+        "NHSLDMEM": {},
+        "REGIONC": {},
+        "UATYP10": {},
+        "DISHWASH": {},
+        "DWASHUSE": {},
+        "DWCYCLE": {
+          "-2": 1275
+        },
+        "AGEDW": {},
+        "CWASHER": {},
+        "TOPFRONT": {},
+        "WASHLOAD": {},
+        "WASHTEMP": {},
+        "DRYER": {},
+        "DRYRUSE": {},
+        "AGECDRYER": {},
+        "TELLWORK": {},
+        "TELLDAYS": {},
+        "TLDESKTOP": {},
+        "TLLAPTOP": {},
+        "AIRCOND": {},
+        "HEATHOME": {},
+        "NUMMEAL": {},
+        "USECOFFEE": {},
+        "SCALEB": {},
+        "SCALEG": {},
+        "SCALEE": {},
+        "PAYHELP": {},
+        "ENERGYASST": {}
+      },
+      "publisher_imputation_flag_1_counts": {
+        "HHSEX": 222,
+        "EDUCATION": 206,
+        "HOUSEHOLDER_RACE": 599,
+        "MONEYPY": 807,
+        "NHSLDMEM": 299,
+        "DISHWASH": 38,
+        "DWASHUSE": 64,
+        "DWCYCLE": 102,
+        "AGEDW": 564,
+        "CWASHER": 42,
+        "TOPFRONT": 69,
+        "WASHLOAD": 46,
+        "WASHTEMP": 98,
+        "DRYER": 38,
+        "DRYRUSE": 50,
+        "AGECDRYER": 405,
+        "TELLWORK": 74,
+        "TELLDAYS": 16,
+        "TLDESKTOP": 19,
+        "TLLAPTOP": 13,
+        "AIRCOND": 23,
+        "HEATHOME": 12,
+        "NUMMEAL": 26,
+        "USECOFFEE": 29,
+        "SCALEB": 164,
+        "SCALEG": 112,
+        "SCALEE": 115,
+        "PAYHELP": 33,
+        "ENERGYASST": 287
+      },
+      "gate_rules": {
+        "DWASHUSE": {
+          "parent": "DISHWASH",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "DWCYCLE": {
+          "parent": "DISHWASH",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "AGEDW": {
+          "parent": "DISHWASH",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "TOPFRONT": {
+          "parent": "CWASHER",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "WASHLOAD": {
+          "parent": "CWASHER",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "WASHTEMP": {
+          "parent": "CWASHER",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "DRYRUSE": {
+          "parent": "DRYER",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "AGECDRYER": {
+          "parent": "DRYER",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "TELLDAYS": {
+          "parent": "TELLWORK",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "TLDESKTOP": {
+          "parent": "TELLWORK",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "TLLAPTOP": {
+          "parent": "TELLWORK",
+          "observed_if": [
+            "1"
+          ]
+        },
+        "PAYHELP": {
+          "parent": "SCALEE",
+          "observed_if": [
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      },
+      "outputs": {
+        "schema": "recs2020/schema.json",
+        "parquet": "recs2020/respondents.parquet"
+      },
+      "data_source_tier": "public_human_microdata"
+    }
+  ],
+  "seed": 20261114,
+  "total_predict_items": 62,
+  "format_note": "Each respondents.parquet contains TRAIN, DEV and TEST roles; the schema specifies their counts.",
+  "build_environment": {
+    "python": "3.13.14",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "pyarrow": "25.0.1",
+    "pyreadr": "0.5.9"
+  }
+}

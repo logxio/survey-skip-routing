@@ -1,0 +1,5995 @@
+{
+  "reference_scope": "Historical offline measurements, extracted from saved result tables. These are not fresh reruns of the public entry point, and do not establish byte identity between every historical experiment and the submitted archive.",
+  "synthetic_h100": {
+    "data_source_tier": "synthetic_partner_schema_sandbox",
+    "items": 301,
+    "rows": [
+      {
+        "dataset": "unhcr",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "items": 213,
+        "final_nll": 0.559624830443139,
+        "stage_nll": {
+          "before_structural_gates": 0.5596907204332174,
+          "after_structural_gates": 0.5597022698394849,
+          "before_post_orthogonal": 0.5597022698394849,
+          "after_post_orthogonal": 0.559624830443139
+        },
+        "wall_seconds": 1973.427600128809,
+        "peak_process_tree_pss_gib": 12.217126846313477,
+        "arm_items_5fold": {
+          "strong": 213,
+          "shallow": 213,
+          "deep": 213,
+          "catboost": 213,
+          "hgb": 200,
+          "logit": 213,
+          "tabpfn": 213,
+          "kumo": 213
+        },
+        "source_results_sha256": "934cefeda7d0a0f647edbbf6c3f4e3d37ed2ed193b423687a1750a2a339ad701"
+      },
+      {
+        "dataset": "world_bank",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "items": 76,
+        "final_nll": 1.2538732282308473,
+        "stage_nll": {
+          "before_structural_gates": 1.2539675685274683,
+          "after_structural_gates": 1.2538732282308473,
+          "before_post_orthogonal": 1.2538732282308473,
+          "after_post_orthogonal": 1.2538732282308473
+        },
+        "wall_seconds": 902.9880274499301,
+        "peak_process_tree_pss_gib": 11.391486167907715,
+        "arm_items_5fold": {
+          "strong": 74,
+          "shallow": 75,
+          "deep": 75,
+          "catboost": 68,
+          "hgb": 52,
+          "logit": 76,
+          "tabpfn": 76,
+          "kumo": 76
+        },
+        "source_results_sha256": "934cefeda7d0a0f647edbbf6c3f4e3d37ed2ed193b423687a1750a2a339ad701"
+      },
+      {
+        "dataset": "unicef",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "items": 12,
+        "final_nll": 0.8337359340884583,
+        "stage_nll": {
+          "before_structural_gates": 0.8338201799349925,
+          "after_structural_gates": 0.833789833220537,
+          "before_post_orthogonal": 0.8337359340884581,
+          "after_post_orthogonal": 0.8337359340884581
+        },
+        "wall_seconds": 322.8637353430968,
+        "peak_process_tree_pss_gib": 6.106550216674805,
+        "arm_items_5fold": {
+          "strong": 12,
+          "shallow": 12,
+          "deep": 12,
+          "catboost": 12,
+          "hgb": 12,
+          "logit": 12,
+          "tabpfn": 12,
+          "kumo": 12
+        },
+        "source_results_sha256": "934cefeda7d0a0f647edbbf6c3f4e3d37ed2ed193b423687a1750a2a339ad701"
+      }
+    ],
+    "macro_final_nll": 0.8824113309208149,
+    "total_wall_seconds": 3199.279362921836,
+    "memory_metric": "Peak process-tree PSS on H100 host; distinct from single-process RSS"
+  },
+  "calibration_replay": {
+    "summary": [
+      {
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "items": 301,
+        "improved": 68,
+        "worsened": 0,
+        "unchanged": 233,
+        "sum_oof_nll_delta": -0.03747661464006415,
+        "sum_holdout_nll_delta": -0.0247718021940296
+      },
+      {
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "items": 62,
+        "improved": 19,
+        "worsened": 0,
+        "unchanged": 43,
+        "sum_oof_nll_delta": -0.03870293153164239,
+        "sum_holdout_nll_delta": -0.031033575587787687
+      },
+      {
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "items": 301,
+        "improved": 57,
+        "worsened": 0,
+        "unchanged": 244,
+        "sum_oof_nll_delta": -0.028000150991871166,
+        "sum_holdout_nll_delta": -0.021088689326596015
+      },
+      {
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "items": 62,
+        "improved": 13,
+        "worsened": 0,
+        "unchanged": 49,
+        "sum_oof_nll_delta": -0.030784606937044934,
+        "sum_holdout_nll_delta": -0.026464144740368678
+      }
+    ],
+    "item_results": [
+      {
+        "dataset": "unhcr",
+        "item": "s2_6_return_decision_maker",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_7_own_house_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_8_own_land_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_9_property_docs_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0002263751843698536,
+        "holdout_nll_delta": -0.00013312248389951709
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_10_house_condition_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_11_house_occupancy_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_1_has_valid_docs_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_2_visited_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_3_who_visited_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_4a_visit_year",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_4b_visit_month",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_5_family_in_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_6_permanent_returns_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_7_num_permanent_returns_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.6030869799843472e-05,
+        "holdout_nll_delta": -2.665076908070496e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_9a_recent_returns_count_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005715627786078148,
+        "holdout_nll_delta": -0.0010284552080319642
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_8a_return_year",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -2.7124466368544375e-05,
+        "holdout_nll_delta": -3.0044872947998513e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_8b_return_month",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_9b_returned_children",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_9c_returnee_working_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_10a_returnee_is_head_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_10b_returnee_gender_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_10c_returnee_age",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_10d_employ_before_return_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_10g_employ_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_11_intent_return_12m_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_1_return_destination_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_2_location_known_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_4_return_alone_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_5_alone_reason_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_6_return_companions_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_safety_improved_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005340822981135807,
+        "holdout_nll_delta": -0.0005128518491426259
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_family_reunite_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_sufficient_resources_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_livelihood_found_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0007180215362255216,
+        "holdout_nll_delta": -0.0011384883531971313
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_services_adequate_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0003692983104240932,
+        "holdout_nll_delta": -0.00041942412948581254
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_property_access_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_movement_freedom_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0004176263071559161,
+        "holdout_nll_delta": -0.00040353789918323724
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_sufficient_info_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_positive_feedback_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_problems_host_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00038013429659955467,
+        "holdout_nll_delta": -0.0003156713570658942
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_residency_delays_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0002711204950471835,
+        "holdout_nll_delta": -0.00028341400805953487
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_residency_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_high_cost_living_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -7.0853786350078e-05,
+        "holdout_nll_delta": -3.0241993547841517e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_limited_jobs_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_work_permit_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_homeland_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005392597285028833,
+        "holdout_nll_delta": -0.0005309696694043575
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_education_opps_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_pna_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_safety_concerns_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_economic_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00029287762768231973,
+        "holdout_nll_delta": -0.00013189915897249271
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_legal_docs_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_debt_host_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0003208430864375389,
+        "holdout_nll_delta": -0.0002943064847025778
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_livelihood_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_services_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00016388501990799442,
+        "holdout_nll_delta": -0.0001289645425171515
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_family_needs_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.5960485424348914e-05,
+        "holdout_nll_delta": -1.3562988830873035e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_housing_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_social_tensions_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_debt_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_advised_against_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_better_assistance_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_no_family_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00020679453122540714,
+        "holdout_nll_delta": -0.0001969135071289707
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_no_resources_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_adapted_host_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.236921575498151e-06,
+        "holdout_nll_delta": -6.805113078878211e-07
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_home_damaged_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_have_citizenship_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_health_travel_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_dont_know_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -8.924254230546769e-06,
+        "holdout_nll_delta": -5.885762176804921e-06
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_PNA_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -3.8716582242581676e-05,
+        "holdout_nll_delta": -5.245702229828009e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_safety_improved_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_legal_access_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_sufficient_resources_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_livelihood_opps_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": -1.1102230246251565e-16
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_basic_services_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_special_services_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_housing_access_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_debt_paid_host_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_family_together_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_reentry_possible_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_asylum_negative_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_debt_paid_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_others_returning_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_host_worse_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_war_host_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.1652114073112951e-05,
+        "holdout_nll_delta": -1.1864738344691261e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_never_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_PNA_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_safety_improved_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_sufficient_resources_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_livelihood_opps_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_basic_services_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_special_services_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_housing_access_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_reentry_possible_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_debt_paid_host_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_debt_paid_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_host_worse_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_12_hope_return_someday_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_13_hope_return_5yr_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.7731985850866216e-05,
+        "holdout_nll_delta": -1.6950004942395402e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_14_visit_importance_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_15_friend_return_likely_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_family_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.8654777627413743e-05,
+        "holdout_nll_delta": -1.2881865707470297e-07
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_safety_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00021384487438902422,
+        "holdout_nll_delta": -3.826902279824296e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_econ_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_no_legal_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_no_econ_host_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_no_services_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_high_cost_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_homeland_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -7.516546762786902e-08,
+        "holdout_nll_delta": -4.199376291147416e-09
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_has_property_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.693564744753573e-05,
+        "holdout_nll_delta": -1.1709531272718898e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_has_resources_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_safety_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_no_econ_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0001481870479890235,
+        "holdout_nll_delta": -0.00017145724160005926
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_no_education_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_no_health_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_no_water_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_no_electricity_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_food_insecurity_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_18_num_network_returned_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_19_origin_comm_freq_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_20_origin_employ_rating_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_21_employ_info_confidence_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_22_return_safety_feeling_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_active_conflict_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_law_enforcement_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_tribal_conflict_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_armed_actors_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_explosives_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_public_spaces_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_no_concerns_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_theft_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_kidnapping_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23a_safety_rank1_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23b_safety_rank2_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_24_origin_electricity_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_25_origin_water_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_0_hh_anyone_working_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_1_is_main_earner_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_3_main_earner_gender",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_4_main_earner_age",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -3.8725459361010905e-05,
+        "holdout_nll_delta": -3.948724353264321e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_5_main_earner_relation_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_6_main_earner_education_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_7_has_work_permit_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_8_worked_pay_lastweek_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_9_business_lastweek_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_10_family_biz_lastweek_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_11_job_but_absent_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_16_employment_type_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_1_unfair_treatment_freq_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_2_citizen_friends_ratio_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_3_refugee_friends_ratio_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_4_employ_discrimination_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_5_shopping_discrimination_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_6_feel_left_out_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_7_life_complicated_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_8_value_not_recognized_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_9_looked_down_on_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_10_community_relations_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_work_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_remittances_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_humanitarian_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_government_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_selling_assets_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -6.657495363811229e-05,
+        "holdout_nll_delta": -1.747052405628633e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_syria_pension_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_savings_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_loans_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_community_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_none_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00012469339776263397,
+        "holdout_nll_delta": -0.0001727654936310068
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_dont_know_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_no_answer_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_2_income_varies_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_3_income_adequacy_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_housing_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_food_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_commodities_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_education_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_health_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_electricity_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_water_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.000439463307028376,
+        "holdout_nll_delta": -0.00015189810634819167
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_5_assistance_received_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_unhcr_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_wfp_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_intl_orgs_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.000159204580940972,
+        "holdout_nll_delta": -0.00021340252685132788
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_government_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_religious_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_ngo_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_7_receive_remittances_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_8_send_remittances_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_9a_debt_host_country_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_9b_debt_syria_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_10_face_challenges_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_movement_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -7.658806128185702e-08,
+        "holdout_nll_delta": -4.585203544626992e-08
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_eviction_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_safety_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_legal_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_employment_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_no_assistance_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -2.9608459406249565e-05,
+        "holdout_nll_delta": -2.2259059749923926e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_debt_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_health_access_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_education_access_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_separation_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_tensions_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_forced_return_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_other",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_12_children_schooling_lbl",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_extra",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_agree",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_consc",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_stability",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_open",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_gm",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_pp",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_s_aware",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_s_manage",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_soc_aware",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005784939655042454,
+        "holdout_nll_delta": -0.0006572831457374306
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_realistic",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.002345000970114919,
+        "holdout_nll_delta": -0.0006462308741432832
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_invest",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_artistic",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_social",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -5.3902061190713724e-05,
+        "holdout_nll_delta": -5.373242922646071e-05
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_enterp",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0009255175744875554,
+        "holdout_nll_delta": -0.001560562918319075
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_convent",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005967068172052503,
+        "holdout_nll_delta": -0.00020105356253363738
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_corsi_1",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_ds_f_2",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_ds_b_2",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_hmt_1",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_cpt_corrected",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_tmt_log_a",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_tmt_err_a",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_tmt_log_b",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_tmt_err_b",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0007569985199522566,
+        "holdout_nll_delta": -0.0013503510391097429
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_mtpt_quit_1",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_mtpt_err_per_s",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_bret_prop",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.000716886740028233,
+        "holdout_nll_delta": -0.00015907377084811714
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howLongSearchingForJob",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.5622303177698083e-05,
+        "holdout_nll_delta": -1.0630981658266148e-05
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howManyHoursSearchedPerWeek",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -6.953779221757772e-05,
+        "holdout_nll_delta": -4.8135925205972097e-05
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howManyApplicationsLastMonth",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0001709918828627366,
+        "holdout_nll_delta": -0.00015183830634851736
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.expectedToFindJobInSixMonths",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -5.0261908958959545e-05,
+        "holdout_nll_delta": -3.472731338551721e-05
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howLongUnemployed",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0016207752679670007,
+        "holdout_nll_delta": -0.0015216126799634244
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howLongInCurrentPosition",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0008508928741236543,
+        "holdout_nll_delta": -0.00024281021112237955
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.appliedInThePastSector",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0019256719602878114,
+        "holdout_nll_delta": -0.003224623769714441
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.preferredSector",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0030373096735742955,
+        "holdout_nll_delta": -0.0016009674581556332
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.jobStrengthsAndWeaknesses",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.helpJobSearch",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.helpGettingJob",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.001879264794378388,
+        "holdout_nll_delta": -0.001372145096958599
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.planToIncreaseJobSearch",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.targetSector",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howManyHoursWillSearchPerWeek",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howManyApplicationsNextMonth",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0006802626901478703,
+        "holdout_nll_delta": -0.0005574813901847442
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.plansToAttachSkillsReport",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.willSkillsAttachHelpGetInterview",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00010552201054569998,
+        "holdout_nll_delta": -9.585276188206482e-05
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.expectsToFindJobInSixMonths",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.wageOfSimilarEmployeesAfter",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0011488431546509137,
+        "holdout_nll_delta": -0.00042778583704405904
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.lowestAcceptablePayAfter",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.accessedLearningLinks",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0017551801216288965,
+        "holdout_nll_delta": -0.0011880581494495557
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howManyHoursToUpskillPerWeek",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.plannedCourses",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0008912503900995183,
+        "holdout_nll_delta": -0.00115277139678982
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.helpGetInterview",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.helpGetJobInDesiredSector",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.reportUsefullness",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.likelyToRecommend",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.001182238337243735,
+        "holdout_nll_delta": -0.0007461691815564553
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_employment_status",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_job_full",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00031755471792582757,
+        "holdout_nll_delta": -1.943386409575254e-07
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_job_number",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_did_full",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_feedback_full",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00016945543292379295,
+        "holdout_nll_delta": -1.1078006773024285e-07
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_feedback_increase_job",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_target_sector",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_help_job_search_full",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_help_get_job_full",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_recommend_full",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_attach_skills_report_full",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00020734625618024083,
+        "holdout_nll_delta": -1.3318465963418902e-07
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_report_help_interview_full",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -6.0625560603044804e-05,
+        "holdout_nll_delta": -4.158930555497875e-08
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_similar_wage_after",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0010706034281440235,
+        "holdout_nll_delta": -0.00010610923936460459
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_low_pay_after",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_search_hours_after",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_applications_next_1m",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_job_offers",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -8.629937267712329e-05,
+        "holdout_nll_delta": -5.847311301820923e-08
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_upskill_hours_week",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_riasec_target_sector",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_feel_work",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_self_efficacy",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q06",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0006170840677846012,
+        "holdout_nll_delta": -0.0003127262758768623
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q07",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q08",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q09",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q10",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.005395108190033193,
+        "holdout_nll_delta": -0.0002788723604074672
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q11",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q12",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0006775546228934282,
+        "holdout_nll_delta": -0.00022362447302359811
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q14",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0002782235315288428,
+        "holdout_nll_delta": -0.00015853992296910313
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q15",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00034582145966233213,
+        "holdout_nll_delta": -3.267794961103743e-05
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q16",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q17",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q18",
+        "bank": "experts",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00041764926402543257,
+        "holdout_nll_delta": -0.00010956047347476794
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201006",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.002018043263081082,
+        "holdout_nll_delta": -0.0010181547817198489
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201023",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201024",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201028",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201029",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "Voted2016",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201103",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201228",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201229",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0004119103849100636,
+        "holdout_nll_delta": -1.0846560450250564e-05
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201230",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201233",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201237",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V202051",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V202066",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0023751658774078255,
+        "holdout_nll_delta": -0.0015767874146094263
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V202072",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0018684112125045838,
+        "holdout_nll_delta": -0.0008728311396832278
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V202073",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Work",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Diabetes",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "HealthGen",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.001635328877315212,
+        "holdout_nll_delta": -0.00040511618098659774
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "DaysPhysHlthBad",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "DaysMentHlthBad",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "LittleInterest",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Depressed",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.001197467122187712,
+        "holdout_nll_delta": -0.0008008106266435
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SleepHrsNight",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0012082230081820189,
+        "holdout_nll_delta": -0.0006365059516417748
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SleepTrouble",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "PhysActive",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "PhysActiveDays",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "TVHrsDay",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "CompHrsDay",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Alcohol12PlusYr",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Smoke100",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SmokeNow",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Marijuana",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "RegularMarij",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "HardDrugs",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SexEver",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SameSex",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SexAge",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "DISHWASH",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "DWASHUSE",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.011007184934326286,
+        "holdout_nll_delta": -0.0083081139515917
+      },
+      {
+        "dataset": "recs2020",
+        "item": "DWCYCLE",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "AGEDW",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0006820092248454035,
+        "holdout_nll_delta": -0.001460142096685546
+      },
+      {
+        "dataset": "recs2020",
+        "item": "CWASHER",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "TOPFRONT",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0006860042734339045,
+        "holdout_nll_delta": -0.00016859729953555558
+      },
+      {
+        "dataset": "recs2020",
+        "item": "WASHLOAD",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.004914942240471287,
+        "holdout_nll_delta": -0.004609747389924923
+      },
+      {
+        "dataset": "recs2020",
+        "item": "WASHTEMP",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0014240163224659153,
+        "holdout_nll_delta": -0.0002907889135759234
+      },
+      {
+        "dataset": "recs2020",
+        "item": "DRYER",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "DRYRUSE",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.004057804840991608,
+        "holdout_nll_delta": -0.006809981371499241
+      },
+      {
+        "dataset": "recs2020",
+        "item": "AGECDRYER",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0008266821141984515,
+        "holdout_nll_delta": -0.0003588530890454855
+      },
+      {
+        "dataset": "recs2020",
+        "item": "TELLWORK",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "TELLDAYS",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0023937586516413756,
+        "holdout_nll_delta": -0.001843040566345877
+      },
+      {
+        "dataset": "recs2020",
+        "item": "TLDESKTOP",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0009039058019543189,
+        "holdout_nll_delta": -0.0007639029911192807
+      },
+      {
+        "dataset": "recs2020",
+        "item": "TLLAPTOP",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "AIRCOND",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "HEATHOME",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "NUMMEAL",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "USECOFFEE",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "SCALEB",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0005533085607258847,
+        "holdout_nll_delta": -0.0007736222637042545
+      },
+      {
+        "dataset": "recs2020",
+        "item": "SCALEG",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.00027969149942524973,
+        "holdout_nll_delta": -6.882418378761912e-05
+      },
+      {
+        "dataset": "recs2020",
+        "item": "SCALEE",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "PAYHELP",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.00025907332157421026,
+        "holdout_nll_delta": -0.0002569088152376553
+      },
+      {
+        "dataset": "recs2020",
+        "item": "ENERGYASST",
+        "bank": "experts",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_6_return_decision_maker",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_7_own_house_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_8_own_land_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_9_property_docs_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0002263751843698536,
+        "holdout_nll_delta": -0.00013312248389951709
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_10_house_condition_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s2_11_house_occupancy_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_1_has_valid_docs_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_2_visited_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_3_who_visited_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_4a_visit_year",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_4b_visit_month",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_5_family_in_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_6_permanent_returns_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_7_num_permanent_returns_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.6030869799843472e-05,
+        "holdout_nll_delta": -2.665076908070496e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_9a_recent_returns_count_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005715627786078148,
+        "holdout_nll_delta": -0.0010284552080319642
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_8a_return_year",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -2.7124466368544375e-05,
+        "holdout_nll_delta": -3.0044872947998513e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_8b_return_month",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_9b_returned_children",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_9c_returnee_working_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_10a_returnee_is_head_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_10b_returnee_gender_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_10c_returnee_age",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_10d_employ_before_return_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_10g_employ_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_11_intent_return_12m_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_1_return_destination_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_2_location_known_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_4_return_alone_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_5_alone_reason_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_6_return_companions_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_safety_improved_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005340822981135807,
+        "holdout_nll_delta": -0.0005128518491426259
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_family_reunite_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_sufficient_resources_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_livelihood_found_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0007180215362255216,
+        "holdout_nll_delta": -0.0011384883531971313
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_services_adequate_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0003692983104240932,
+        "holdout_nll_delta": -0.00041942412948581254
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_property_access_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_movement_freedom_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0004176263071559161,
+        "holdout_nll_delta": -0.00040353789918323724
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_sufficient_info_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_positive_feedback_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_problems_host_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00038013429659955467,
+        "holdout_nll_delta": -0.0003156713570658942
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_residency_delays_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0002711204950471835,
+        "holdout_nll_delta": -0.00028341400805953487
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_residency_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_high_cost_living_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -7.0853786350078e-05,
+        "holdout_nll_delta": -3.0241993547841517e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_limited_jobs_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_work_permit_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_homeland_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005392597285028833,
+        "holdout_nll_delta": -0.0005309696694043575
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_education_opps_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7a_7_reason_pna_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_safety_concerns_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_economic_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00029287762768231973,
+        "holdout_nll_delta": -0.00013189915897249271
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_legal_docs_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_debt_host_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0003208430864375389,
+        "holdout_nll_delta": -0.0002943064847025778
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_livelihood_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_services_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00016388501990799442,
+        "holdout_nll_delta": -0.0001289645425171515
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_family_needs_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.9273894135307668e-05,
+        "holdout_nll_delta": -1.6907334005222818e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_housing_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_social_tensions_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_debt_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_advised_against_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_better_assistance_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_no_family_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00020679453122540714,
+        "holdout_nll_delta": -0.0001969135071289707
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_no_resources_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_adapted_host_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_home_damaged_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_have_citizenship_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_health_travel_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_dont_know_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -8.924254230546769e-06,
+        "holdout_nll_delta": -5.885762176804921e-06
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_1_no_return_PNA_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -3.8716582242581676e-05,
+        "holdout_nll_delta": -5.245702229828009e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_safety_improved_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_legal_access_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_sufficient_resources_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_livelihood_opps_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": -1.1102230246251565e-16
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_basic_services_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_special_services_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_housing_access_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_debt_paid_host_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_family_together_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_reentry_possible_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_asylum_negative_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_debt_paid_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_others_returning_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_host_worse_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_war_host_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_never_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7b_2_recon_PNA_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_safety_improved_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_sufficient_resources_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_livelihood_opps_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_basic_services_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_special_services_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_housing_access_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_reentry_possible_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_debt_paid_host_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_debt_paid_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_host_worse_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s7c_1_cond_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_12_hope_return_someday_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_13_hope_return_5yr_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.7731985850866216e-05,
+        "holdout_nll_delta": -1.6950004942395402e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_14_visit_importance_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_15_friend_return_likely_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_family_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.8654777627413743e-05,
+        "holdout_nll_delta": -1.2881865707470297e-07
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_safety_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00021384487438902422,
+        "holdout_nll_delta": -3.826902279824296e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_econ_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_no_legal_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_no_econ_host_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_no_services_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_high_cost_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_homeland_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -7.516546762786902e-08,
+        "holdout_nll_delta": -4.199376291147416e-09
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_has_property_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.693564744753573e-05,
+        "holdout_nll_delta": -1.1709531272718898e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_has_resources_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_16_friend_ret_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_safety_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_no_econ_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0001481870479890235,
+        "holdout_nll_delta": -0.00017145724160005926
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_no_education_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_no_health_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_no_water_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_no_electricity_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_food_insecurity_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_17_friend_no_ret_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_18_num_network_returned_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_19_origin_comm_freq_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_20_origin_employ_rating_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_21_employ_info_confidence_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_22_return_safety_feeling_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_active_conflict_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_law_enforcement_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_tribal_conflict_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_armed_actors_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_explosives_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_public_spaces_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_no_concerns_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_theft_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_kidnapping_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23_safety_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23a_safety_rank1_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_23b_safety_rank2_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_24_origin_electricity_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s3_25_origin_water_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_0_hh_anyone_working_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_1_is_main_earner_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_3_main_earner_gender",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_4_main_earner_age",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -3.8725459361010905e-05,
+        "holdout_nll_delta": -3.948724353264321e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_5_main_earner_relation_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_6_main_earner_education_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_7_has_work_permit_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_8_worked_pay_lastweek_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_9_business_lastweek_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_10_family_biz_lastweek_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_11_job_but_absent_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s4_16_employment_type_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_1_unfair_treatment_freq_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_2_citizen_friends_ratio_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_3_refugee_friends_ratio_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_4_employ_discrimination_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_5_shopping_discrimination_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_6_feel_left_out_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_7_life_complicated_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_8_value_not_recognized_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_9_looked_down_on_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s5_10_community_relations_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_work_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_remittances_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_humanitarian_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_government_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_selling_assets_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -6.657495363811229e-05,
+        "holdout_nll_delta": -1.747052405628633e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_syria_pension_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_savings_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_loans_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_community_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_none_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00012469339776263397,
+        "holdout_nll_delta": -0.0001727654936310068
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_dont_know_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_1_income_no_answer_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_2_income_varies_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_3_income_adequacy_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_housing_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_food_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_commodities_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_education_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_health_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_electricity_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_water_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_4_need_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.000439463307028376,
+        "holdout_nll_delta": -0.00015189810634819167
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_5_assistance_received_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_unhcr_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_wfp_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_intl_orgs_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.000159204580940972,
+        "holdout_nll_delta": -0.00021340252685132788
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_government_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_religious_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_ngo_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_6_assist_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_7_receive_remittances_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_8_send_remittances_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_9a_debt_host_country_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_9b_debt_syria_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_10_face_challenges_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_movement_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -7.658806128185702e-08,
+        "holdout_nll_delta": -4.585203544626992e-08
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_eviction_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_safety_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_legal_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_employment_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_no_assistance_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -3.926076564941816e-05,
+        "holdout_nll_delta": -3.211910660397277e-05
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_debt_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_health_access_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_education_access_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_separation_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_tensions_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_forced_return_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_11_challenge_other",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unhcr",
+        "item": "s6_12_children_schooling_lbl",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_extra",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_agree",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_consc",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_stability",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_open",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_gm",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_pp",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_s_aware",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_s_manage",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_soc_aware",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005784939655042454,
+        "holdout_nll_delta": -0.0006572831457374306
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_realistic",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.002345000970114919,
+        "holdout_nll_delta": -0.0006462308741432832
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_invest",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_artistic",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_social",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -5.3902061190713724e-05,
+        "holdout_nll_delta": -5.373242922646071e-05
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_enterp",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.000965048325456408,
+        "holdout_nll_delta": -0.001576983010935784
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_convent",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005967068172052503,
+        "holdout_nll_delta": -0.00020105356253363738
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_corsi_1",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_ds_f_2",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_ds_b_2",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_hmt_1",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_cpt_corrected",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_tmt_log_a",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_tmt_err_a",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_tmt_log_b",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_tmt_err_b",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0007569985199522566,
+        "holdout_nll_delta": -0.0013503510391097429
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_mtpt_quit_1",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_mtpt_err_per_s",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "sc_nstd_bret_prop",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.000716886740028233,
+        "holdout_nll_delta": -0.00015907377084811714
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howLongSearchingForJob",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -1.5622303177698083e-05,
+        "holdout_nll_delta": -1.0630981658266148e-05
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howManyHoursSearchedPerWeek",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -6.953779221757772e-05,
+        "holdout_nll_delta": -4.8135925205972097e-05
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howManyApplicationsLastMonth",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0001709918828627366,
+        "holdout_nll_delta": -0.00015183830634851736
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.expectedToFindJobInSixMonths",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -5.0261908958959545e-05,
+        "holdout_nll_delta": -3.472731338551721e-05
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howLongUnemployed",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0008445738475257869,
+        "holdout_nll_delta": -0.001509099535276115
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howLongInCurrentPosition",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0008508928741236543,
+        "holdout_nll_delta": -0.00024281021112237955
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.appliedInThePastSector",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0019256719602878114,
+        "holdout_nll_delta": -0.003224623769714441
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.preferredSector",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0031661021245885657,
+        "holdout_nll_delta": -0.0016042627051686686
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.jobStrengthsAndWeaknesses",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.helpJobSearch",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.helpGettingJob",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.planToIncreaseJobSearch",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.targetSector",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howManyHoursWillSearchPerWeek",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howManyApplicationsNextMonth",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0006802626901478703,
+        "holdout_nll_delta": -0.0005574813901847442
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.plansToAttachSkillsReport",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.willSkillsAttachHelpGetInterview",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.expectsToFindJobInSixMonths",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.wageOfSimilarEmployeesAfter",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.lowestAcceptablePayAfter",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.accessedLearningLinks",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.howManyHoursToUpskillPerWeek",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.plannedCourses",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.helpGetInterview",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.helpGetJobInDesiredSector",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.reportUsefullness",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "user.likelyToRecommend",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_employment_status",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_job_full",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00031755471792582757,
+        "holdout_nll_delta": -1.943386409575254e-07
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_job_number",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_did_full",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_feedback_full",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00016945543292379295,
+        "holdout_nll_delta": -1.1078006773024285e-07
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_feedback_increase_job",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_target_sector",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_help_job_search_full",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_help_get_job_full",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_recommend_full",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_attach_skills_report_full",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.00020734625618024083,
+        "holdout_nll_delta": -1.3318465963418902e-07
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_report_help_interview_full",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -6.0625560603044804e-05,
+        "holdout_nll_delta": -4.158930555497875e-08
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_similar_wage_after",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_low_pay_after",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_search_hours_after",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_applications_next_1m",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_job_offers",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -8.629937267712329e-05,
+        "holdout_nll_delta": -5.847311301820923e-08
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_upskill_hours_week",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_riasec_target_sector",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_feel_work",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005274806006914101,
+        "holdout_nll_delta": -0.0004934065158643808
+      },
+      {
+        "dataset": "world_bank",
+        "item": "tr_self_efficacy",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q06",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.0005852596664723819,
+        "holdout_nll_delta": -0.001525889883719378
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q07",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q08",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q09",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q10",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.005395108190033193,
+        "holdout_nll_delta": -0.0002788723604074672
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q11",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q12",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q14",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": -0.000387832806381605,
+        "holdout_nll_delta": -0.00021575015366492867
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q15",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q16",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q17",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "unicef",
+        "item": "Q18",
+        "bank": "frozen",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201006",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.002018043263081082,
+        "holdout_nll_delta": -0.0010181547817198489
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201023",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201024",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201028",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201029",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "Voted2016",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201103",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201228",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201229",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201230",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201233",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V201237",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V202051",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V202066",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0023751658774078255,
+        "holdout_nll_delta": -0.0015767874146094263
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V202072",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0018684112125045838,
+        "holdout_nll_delta": -0.0008728311396832278
+      },
+      {
+        "dataset": "anes2020",
+        "item": "V202073",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Work",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Diabetes",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "HealthGen",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "DaysPhysHlthBad",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "DaysMentHlthBad",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "LittleInterest",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Depressed",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SleepHrsNight",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SleepTrouble",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "PhysActive",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "PhysActiveDays",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "TVHrsDay",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "CompHrsDay",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Alcohol12PlusYr",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Smoke100",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SmokeNow",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "Marijuana",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "RegularMarij",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "HardDrugs",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SexEver",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SameSex",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "nhanes2011_adults",
+        "item": "SexAge",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "DISHWASH",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "DWASHUSE",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.011759605572334575,
+        "holdout_nll_delta": -0.009191628911095151
+      },
+      {
+        "dataset": "recs2020",
+        "item": "DWCYCLE",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "AGEDW",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0006820092248454035,
+        "holdout_nll_delta": -0.001460142096685546
+      },
+      {
+        "dataset": "recs2020",
+        "item": "CWASHER",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "TOPFRONT",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "WASHLOAD",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0029024751123229997,
+        "holdout_nll_delta": -0.0029918837118358965
+      },
+      {
+        "dataset": "recs2020",
+        "item": "WASHTEMP",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0014240163224659153,
+        "holdout_nll_delta": -0.0002907889135759234
+      },
+      {
+        "dataset": "recs2020",
+        "item": "DRYER",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "DRYRUSE",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0028917305497651036,
+        "holdout_nll_delta": -0.005091175326469077
+      },
+      {
+        "dataset": "recs2020",
+        "item": "AGECDRYER",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0007325629061829542,
+        "holdout_nll_delta": -0.0003166202442375088
+      },
+      {
+        "dataset": "recs2020",
+        "item": "TELLWORK",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "TELLDAYS",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0023937586516413756,
+        "holdout_nll_delta": -0.001843040566345877
+      },
+      {
+        "dataset": "recs2020",
+        "item": "TLDESKTOP",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0009039058019543189,
+        "holdout_nll_delta": -0.0007639029911192807
+      },
+      {
+        "dataset": "recs2020",
+        "item": "TLLAPTOP",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "AIRCOND",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "HEATHOME",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "NUMMEAL",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "USECOFFEE",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "SCALEB",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.0005533085607258847,
+        "holdout_nll_delta": -0.0007736222637042545
+      },
+      {
+        "dataset": "recs2020",
+        "item": "SCALEG",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "SCALEE",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      },
+      {
+        "dataset": "recs2020",
+        "item": "PAYHELP",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": -0.00027961388181291236,
+        "holdout_nll_delta": -0.0002735663792876597
+      },
+      {
+        "dataset": "recs2020",
+        "item": "ENERGYASST",
+        "bank": "frozen",
+        "data_source_tier": "public_human_microdata",
+        "oof_nll_delta": 0.0,
+        "holdout_nll_delta": 0.0
+      }
+    ],
+    "source_summary_sha256": "92accfa1f82b85402ebff2aa753dc67985782fe2685d9b4b66e5bba7749debc0",
+    "scope": "Cached baseline probabilities with calibration stages replayed; fixed development holdout. This is distinct from a fresh end-to-end make_sandbox replay."
+  },
+  "official_hidden_test": {
+    "data_source_tier": "official_hidden_competition",
+    "submission_id": "1059644",
+    "overall_skill": 0.4856790266,
+    "skill_unhcr": 0.8780828303,
+    "skill_unicef": 0.3417955115,
+    "skill_world_bank": 0.2371587379,
+    "provenance": "Previously reported leaderboard values, supplied with the repository; no competition service was queried for this reproduction."
+  },
+  "warnings": [
+    "NLL and leaderboard skill have different scales.",
+    "Invented sandbox records are not hidden partner microdata.",
+    "The new replay script exercises the public entry point and does not reconstruct cached historical ablation banks."
+  ],
+  "fresh_short_table_replay": {
+    "data_source_tier": "synthetic_partner_schema_sandbox",
+    "seed": 0,
+    "per_survey_budget_seconds": 10,
+    "rows": [
+      {
+        "dataset": "unhcr",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "items": 213,
+        "query_rows": 1449,
+        "mean_item_nll": 0.581731526946343,
+        "output_contract_valid": true,
+        "full_pipeline_completed": false,
+        "short_table_items": 213
+      },
+      {
+        "dataset": "world_bank",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "items": 76,
+        "query_rows": 1212,
+        "mean_item_nll": 1.1508966151056264,
+        "output_contract_valid": true,
+        "full_pipeline_completed": false,
+        "short_table_items": 76
+      },
+      {
+        "dataset": "unicef",
+        "data_source_tier": "synthetic_partner_schema_sandbox",
+        "items": 12,
+        "query_rows": 3473,
+        "mean_item_nll": 0.8223112763493418,
+        "output_contract_valid": true,
+        "full_pipeline_completed": false,
+        "short_table_items": 12
+      }
+    ],
+    "scope": "Fresh public entry-point smoke on the default public generator. Values differ from historical H100 proxy measurements."
+  }
+}

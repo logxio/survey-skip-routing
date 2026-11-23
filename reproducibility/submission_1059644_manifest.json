@@ -1,0 +1,1001 @@
+{
+  "submission_id": "1059644",
+  "archive_filename": "v160_final_3600s.zip",
+  "archive_sha256": "cad9c0d7ab6ff7d3e72c7e4ed9b4fe8e8a1aede8394be7a2f3b3f9dc07d57dca",
+  "archive_member_count": 196,
+  "byte_identical_inference_members_count": 195,
+  "single_differing_archive_member": {
+    "path": "README.md",
+    "archive_sha256": "bea5e8fda9eeb6a0377838c9a9247e3e6cbcfa46985db3b9eab7f67c134c5d2b",
+    "archive_bytes": 10549,
+    "explanation": "The submitted archive contains a minimal submission README, while the public repository provides an expanded documentation README; all 195 inference code and configuration members are byte-for-byte identical."
+  },
+  "public_repo_preserved_commits": {
+    "paper_cited_root": "d0dbfe4cbe5e59f87525579c6d6dede819dfbaad",
+    "readme_mathjax_fix": "388b63a5370e6f6be78dc7b4b3529b2bd03aab60"
+  },
+  "public_only_additions": [
+    "LICENSE",
+    "assets/overview-dark.svg",
+    "assets/overview-light.svg",
+    "toolkit/survey_routing.py",
+    "reproducibility/..."
+  ],
+  "files": [
+    {
+      "path": "LICENSE_Kumo-Tabular.txt",
+      "bytes": 2693,
+      "sha256": "44b43ed7b8e0f987dc5e90fb6cb4b901eccf0b14dc9f17a9033951603851d37d"
+    },
+    {
+      "path": "LICENSE_TabPFN-3.5.txt",
+      "bytes": 16905,
+      "sha256": "9570fdd687bb76ed45499412ad57d6ba949848e6d731f1242572bb57f2f73ae1"
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 1093,
+      "sha256": "cf50354cfee3a9eea48fcd774e9edc5e5a46a161a93a15903f1ac6a74301c326"
+    },
+    {
+      "path": "anchor_transition.py",
+      "bytes": 3485,
+      "sha256": "f48725c83386db244d4e040b03cde1f04a545e185929782a408b16da852191e5"
+    },
+    {
+      "path": "base.py",
+      "bytes": 56896,
+      "sha256": "8bf2e2be11a19ed62344f827ce07c8a7781a7cb73bceb24c163c892bed0aa879"
+    },
+    {
+      "path": "chain_features.py",
+      "bytes": 33734,
+      "sha256": "9330fcba2d91f28f247d9baff548b2cf582e0e192f40bb485237ad3e094cbaa0"
+    },
+    {
+      "path": "country_marginals.json",
+      "bytes": 70936,
+      "sha256": "9c143f27a1c15d6dd994bee364a0a0890174ab0f7e786ada0a94829aea55f2ce"
+    },
+    {
+      "path": "cross_round.py",
+      "bytes": 39721,
+      "sha256": "3c0ce15ec140acb0e017669361879770b5058a5df3fbf4ac97291d7fc80fc624"
+    },
+    {
+      "path": "engine_v56wb/LICENSE_Kumo-Tabular.txt",
+      "bytes": 2693,
+      "sha256": "44b43ed7b8e0f987dc5e90fb6cb4b901eccf0b14dc9f17a9033951603851d37d"
+    },
+    {
+      "path": "engine_v56wb/LICENSE_TabPFN-3.5.txt",
+      "bytes": 16905,
+      "sha256": "9570fdd687bb76ed45499412ad57d6ba949848e6d731f1242572bb57f2f73ae1"
+    },
+    {
+      "path": "engine_v56wb/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "engine_v56wb/anchor_transition.py",
+      "bytes": 3487,
+      "sha256": "aa42ad4cbad2f8ab3331232f004b4f765df62b217b2edaf7c07a4e52b583251a"
+    },
+    {
+      "path": "engine_v56wb/base.py",
+      "bytes": 56899,
+      "sha256": "c97518b0cc7462ae3a1cad137c897b07fb256cd35dfdd9e76e5a831b1a252193"
+    },
+    {
+      "path": "engine_v56wb/chain_features.py",
+      "bytes": 36451,
+      "sha256": "1f282e2181ac27dc2334b48704576a25afd3e0ef93eb4c335b8e40aa8002c9bb"
+    },
+    {
+      "path": "engine_v56wb/country_marginals.json",
+      "bytes": 70936,
+      "sha256": "9c143f27a1c15d6dd994bee364a0a0890174ab0f7e786ada0a94829aea55f2ce"
+    },
+    {
+      "path": "engine_v56wb/cross_round.py",
+      "bytes": 39725,
+      "sha256": "8bf017f34a1b3a3d1476b86d7fb80dbf964a30901c5cae9c09493ab97663ede4"
+    },
+    {
+      "path": "engine_v56wb/finite_pop_raking.py",
+      "bytes": 16224,
+      "sha256": "8fcbb9e0dda4e1f3d86f2c0fd94e41b2670165ab1de071d678d6d140771564ff"
+    },
+    {
+      "path": "engine_v56wb/full_cell_eb.py",
+      "bytes": 35230,
+      "sha256": "4637cb082d791531abb79716edbd74a5e731c6b269ce6a4acc9359a2d75f1dfd"
+    },
+    {
+      "path": "engine_v56wb/gate_decomposition.py",
+      "bytes": 7224,
+      "sha256": "8ab9eaae29f364b868b098866c5c453fd4e51192f6c1eb73046ec9ec2e94a72f"
+    },
+    {
+      "path": "engine_v56wb/given_crosses.py",
+      "bytes": 2960,
+      "sha256": "8976921ec384c60f2f7d1ae23f43bd8d456d02a2760f94682c18b2de7ecef8ff"
+    },
+    {
+      "path": "engine_v56wb/gpu.py",
+      "bytes": 17442,
+      "sha256": "eafd1ea4a951e33353619a1e4bea1e4264969fea0b1336351a843fd99b332c95"
+    },
+    {
+      "path": "engine_v56wb/high_order_tables.py",
+      "bytes": 3558,
+      "sha256": "45db81dc7df05932237cbe18f217f6b74bd70faf429449c1a8741742ae5a5d4d"
+    },
+    {
+      "path": "engine_v56wb/irt_gh81.py",
+      "bytes": 9185,
+      "sha256": "b599894afefc1f5db8382cb9b9798852c872b8050925f2a889585478d3d1f240"
+    },
+    {
+      "path": "engine_v56wb/joint_targets.py",
+      "bytes": 1978,
+      "sha256": "734f76b9fb4573aad61083558c3c69825ce15ab33ae06b8ce9b6f7bd5e8dc2bd"
+    },
+    {
+      "path": "engine_v56wb/latent_profiles.py",
+      "bytes": 23206,
+      "sha256": "e0fcf4c036ee7cdd969479b7c5be74b573ea5ade98a203b2e4969d9da7096c6c"
+    },
+    {
+      "path": "engine_v56wb/main.py",
+      "bytes": 83856,
+      "sha256": "7097d0cc7d987b0bc6b011e1d911edfd055ff9fe10df534d2094c2ffc4612037"
+    },
+    {
+      "path": "engine_v56wb/model_config.py",
+      "bytes": 54,
+      "sha256": "c04231a2db6b02268882548261df8a83dfad6d262318eea4e4edd4e17bbc7a07"
+    },
+    {
+      "path": "engine_v56wb/paired_transition.py",
+      "bytes": 10327,
+      "sha256": "5ceb7478d1ea8697da412a5206c80dec99787c788fe5aa65506514f515060a93"
+    },
+    {
+      "path": "engine_v56wb/post_orthogonal.py",
+      "bytes": 21215,
+      "sha256": "6206a1052ea38ae631376a484b1ac8175a6d9d66652317a77ef6f7e76892369b"
+    },
+    {
+      "path": "engine_v56wb/propagate_structural_gates.py",
+      "bytes": 585189,
+      "sha256": "2981d9fea6a057b8044c4d2e323816e9c9ea47f6ba2029fbb3960d2dade97cd0"
+    },
+    {
+      "path": "engine_v56wb/rao_blackwell.py",
+      "bytes": 2077,
+      "sha256": "d37efbc4059af5ea6957953b99528472127b426328a73397e5c15792b0cd51e8"
+    },
+    {
+      "path": "engine_v56wb/rb_cell_eb.py",
+      "bytes": 8771,
+      "sha256": "1ca61523a8491c8d2a73f3e26782b1c6d3d174cdf8ddae36c3b64c4584eb4d6b"
+    },
+    {
+      "path": "engine_v56wb/stratified_kernel_prior.py",
+      "bytes": 21550,
+      "sha256": "a4f6e77837df08504413051a3be21c27c81cb6300ddfd22d91316597e6a35221"
+    },
+    {
+      "path": "engine_v56wb/survey_prior_data.py",
+      "bytes": 183920,
+      "sha256": "93233bbf94781dc19a11e885665d566b546db2c174d090655e3da3670d2c19c2"
+    },
+    {
+      "path": "engine_v56wb/survey_priors.py",
+      "bytes": 35515,
+      "sha256": "18dfce6beae756e8b22b1ff80fe232d7e7a26c343951677fd735ee7b260a3425"
+    },
+    {
+      "path": "engine_v56wb/tracer_followup.py",
+      "bytes": 32304,
+      "sha256": "45da872931a6ada934158985ba16415b56bb02d2eef5f03e19b5b1c9b906bd6f"
+    },
+    {
+      "path": "engine_v56wb/wb_psychometrics.py",
+      "bytes": 7601,
+      "sha256": "39b41f51f427698578020630a3e33793214a8a3c39f8cc977259bb8ed2f07e6c"
+    },
+    {
+      "path": "engine_v56wb/wb_scale_data.py",
+      "bytes": 1110,
+      "sha256": "1820b8e441c1780c21e2d01b5eef0dc1d7c721949d62100fab888b5fd5b57877"
+    },
+    {
+      "path": "engine_v56wb/webinar_prior_data.py",
+      "bytes": 192227,
+      "sha256": "38cdb9df01a9fab4dc8930a4c1ed8456d16d9085629dd23986da8fc28f48b99e"
+    },
+    {
+      "path": "engine_v56wb/webinar_priors.py",
+      "bytes": 20316,
+      "sha256": "f9318cb16d95bda6439fcf5168747905b5d173b18a1d30931616a41252eef8c7"
+    },
+    {
+      "path": "engine_v64/LICENSE_Kumo-Tabular.txt",
+      "bytes": 2693,
+      "sha256": "44b43ed7b8e0f987dc5e90fb6cb4b901eccf0b14dc9f17a9033951603851d37d"
+    },
+    {
+      "path": "engine_v64/LICENSE_TabPFN-3.5.txt",
+      "bytes": 16905,
+      "sha256": "9570fdd687bb76ed45499412ad57d6ba949848e6d731f1242572bb57f2f73ae1"
+    },
+    {
+      "path": "engine_v64/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "engine_v64/anchor_transition.py",
+      "bytes": 3487,
+      "sha256": "aa42ad4cbad2f8ab3331232f004b4f765df62b217b2edaf7c07a4e52b583251a"
+    },
+    {
+      "path": "engine_v64/base.py",
+      "bytes": 56490,
+      "sha256": "a06d6341c69efd9700cfe09aa4e2c7703f6b27330ba913f0a1ea3b8569e79e77"
+    },
+    {
+      "path": "engine_v64/chain_features.py",
+      "bytes": 45421,
+      "sha256": "f6ae9764ab5adcc11a5ae895a0c37957a2eadfc7acdd0ee5d636e2cfbea70fb4"
+    },
+    {
+      "path": "engine_v64/country_marginals.json",
+      "bytes": 70936,
+      "sha256": "9c143f27a1c15d6dd994bee364a0a0890174ab0f7e786ada0a94829aea55f2ce"
+    },
+    {
+      "path": "engine_v64/cross_round.py",
+      "bytes": 43973,
+      "sha256": "70a4dd1a5a21241ff378fc2fc82abf7df0dfa5d287ad18963b9cd73b8306008b"
+    },
+    {
+      "path": "engine_v64/erpis_ipf_projection.py",
+      "bytes": 6276,
+      "sha256": "b97d4f8f718ae6945c1fafe754e90361e84f8ec8aa4d4fd88c41ba42f8ff4b4b"
+    },
+    {
+      "path": "engine_v64/erpis_source_data.py",
+      "bytes": 4817,
+      "sha256": "6f09c342c153118d25e488300a4fcfc8f2ed14ae0c84f11c8bcc93f9bad25b61"
+    },
+    {
+      "path": "engine_v64/finite_pop_raking.py",
+      "bytes": 16701,
+      "sha256": "10c2532f42ee17f5fb1d7aba05732fb063746afd9f20e4ebeecff05bb2893fb7"
+    },
+    {
+      "path": "engine_v64/floor_fill.py",
+      "bytes": 3388,
+      "sha256": "386032a4b0ca382d7d9b1ff2f75ae8227787bb131e20699ed991ef50333ed2df"
+    },
+    {
+      "path": "engine_v64/full_cell_eb.py",
+      "bytes": 35715,
+      "sha256": "7e0800f81e8fc8b2844f1875488c989ca84d023c061081a8f5f04d5fdb6122d6"
+    },
+    {
+      "path": "engine_v64/gate_decomposition.py",
+      "bytes": 9581,
+      "sha256": "5c440cdb90b19bf6316eff5adb5e3c9ebb29e5670b1c55f923d680395b398f60"
+    },
+    {
+      "path": "engine_v64/given_crosses.py",
+      "bytes": 2960,
+      "sha256": "8976921ec384c60f2f7d1ae23f43bd8d456d02a2760f94682c18b2de7ecef8ff"
+    },
+    {
+      "path": "engine_v64/gpu.py",
+      "bytes": 17530,
+      "sha256": "57bce014cefbb70ff9cbedf602a862a16b9439a85576b2e43f5ac2778f9e3f58"
+    },
+    {
+      "path": "engine_v64/high_order_tables.py",
+      "bytes": 3558,
+      "sha256": "45db81dc7df05932237cbe18f217f6b74bd70faf429449c1a8741742ae5a5d4d"
+    },
+    {
+      "path": "engine_v64/irt_gh81.py",
+      "bytes": 9185,
+      "sha256": "b599894afefc1f5db8382cb9b9798852c872b8050925f2a889585478d3d1f240"
+    },
+    {
+      "path": "engine_v64/joint_targets.py",
+      "bytes": 2851,
+      "sha256": "2be196539af3577689bf2eba93573e4d66e47741e41df97519951adf0125831b"
+    },
+    {
+      "path": "engine_v64/latent_classes.py",
+      "bytes": 48264,
+      "sha256": "0093ba107709be93751f44b5c2fd53c696222939be07d3682b2c029eb5cb2bfd"
+    },
+    {
+      "path": "engine_v64/latent_gate_routes.py",
+      "bytes": 7645,
+      "sha256": "bf226bf94651a13c9b39296083b50d5a3a39681a6ced2ce3b2b940d9dfc089a8"
+    },
+    {
+      "path": "engine_v64/latent_profiles.py",
+      "bytes": 23206,
+      "sha256": "e0fcf4c036ee7cdd969479b7c5be74b573ea5ade98a203b2e4969d9da7096c6c"
+    },
+    {
+      "path": "engine_v64/main.py",
+      "bytes": 112279,
+      "sha256": "9041976971ffbe0b0f3a6d8c96d208529c3d41db13683c7ad7872f9d6999a0c5"
+    },
+    {
+      "path": "engine_v64/model_config.py",
+      "bytes": 54,
+      "sha256": "c04231a2db6b02268882548261df8a83dfad6d262318eea4e4edd4e17bbc7a07"
+    },
+    {
+      "path": "engine_v64/paired_transition.py",
+      "bytes": 10327,
+      "sha256": "5ceb7478d1ea8697da412a5206c80dec99787c788fe5aa65506514f515060a93"
+    },
+    {
+      "path": "engine_v64/panel_pairs.py",
+      "bytes": 6161,
+      "sha256": "03b8be8b57edd8c0d034ed4c6a65a0d74e10aa6d0a2edcb7c7a71726cca73797"
+    },
+    {
+      "path": "engine_v64/panel_transition.py",
+      "bytes": 5582,
+      "sha256": "a7b557bbc62fcb71c7abcaaf7662f06a5e06476dc2dd24cb6f20057cf9da6982"
+    },
+    {
+      "path": "engine_v64/post_gate.py",
+      "bytes": 8015,
+      "sha256": "9d85cc8ff093e3fc7e720e9ff17d1e0fc789acc7f76baa0334c8cc9689c3a2b6"
+    },
+    {
+      "path": "engine_v64/post_orthogonal.py",
+      "bytes": 21762,
+      "sha256": "3289dd8f32e71dc8eb62b2cf1007f8cf4dba7bb31410bb992710c3f4dc6f99f7"
+    },
+    {
+      "path": "engine_v64/propagate_structural_gates.py",
+      "bytes": 602551,
+      "sha256": "adedac5258d34d0c9dc76fec2977ee257938d9ec3bb125646eb3f6dd1aba6de8"
+    },
+    {
+      "path": "engine_v64/rao_blackwell.py",
+      "bytes": 2077,
+      "sha256": "d37efbc4059af5ea6957953b99528472127b426328a73397e5c15792b0cd51e8"
+    },
+    {
+      "path": "engine_v64/rb_cell_eb.py",
+      "bytes": 8771,
+      "sha256": "1ca61523a8491c8d2a73f3e26782b1c6d3d174cdf8ddae36c3b64c4584eb4d6b"
+    },
+    {
+      "path": "engine_v64/stratified_kernel_prior.py",
+      "bytes": 21550,
+      "sha256": "a4f6e77837df08504413051a3be21c27c81cb6300ddfd22d91316597e6a35221"
+    },
+    {
+      "path": "engine_v64/survey_prior_data.py",
+      "bytes": 183920,
+      "sha256": "93233bbf94781dc19a11e885665d566b546db2c174d090655e3da3670d2c19c2"
+    },
+    {
+      "path": "engine_v64/survey_priors.py",
+      "bytes": 35635,
+      "sha256": "b452e1bb836ea381cdced56182a2f82ef88b2dd45700e796b1d004d9bcd3a16d"
+    },
+    {
+      "path": "engine_v64/tracer_followup.py",
+      "bytes": 32304,
+      "sha256": "45da872931a6ada934158985ba16415b56bb02d2eef5f03e19b5b1c9b906bd6f"
+    },
+    {
+      "path": "engine_v64/twin_base.py",
+      "bytes": 12851,
+      "sha256": "9e0d809ffe01f5b24415960a1b7a91c35b576f8a637dff1bb912c4051c4bc866"
+    },
+    {
+      "path": "engine_v64/twin_collision.py",
+      "bytes": 10545,
+      "sha256": "75c26efaa0c749cbf870c834ec5d87409c39c4a1babe839ce483a5593e72c49f"
+    },
+    {
+      "path": "engine_v64/twin_grid.py",
+      "bytes": 20319,
+      "sha256": "c87af3093f7f163fd773bfac770cb143e1c0529c16b5b8bf113a7fe199e4eaa6"
+    },
+    {
+      "path": "engine_v64/twin_identity.py",
+      "bytes": 11472,
+      "sha256": "181c3d957a3b248165b15099b12c4c24a25a00f0d1bc1ed866848e8f1068b35c"
+    },
+    {
+      "path": "engine_v64/twin_posterior.py",
+      "bytes": 9720,
+      "sha256": "bbc97592a1c729fca4b51f794702674ffd9334c52a439b6a2ff5388315e08e97"
+    },
+    {
+      "path": "engine_v64/v64_config.py",
+      "bytes": 280,
+      "sha256": "c68c8c1fe3b1e8c37b997c39875fb0764e640ed306854eea2cc8c4195307114c"
+    },
+    {
+      "path": "engine_v64/wb_psychometrics.py",
+      "bytes": 7661,
+      "sha256": "afd8a4cee53d0507fb0ff39533b807cc0535818ab66e7f89b48e8b356dea162b"
+    },
+    {
+      "path": "engine_v64/wb_scale_data.py",
+      "bytes": 1110,
+      "sha256": "1820b8e441c1780c21e2d01b5eef0dc1d7c721949d62100fab888b5fd5b57877"
+    },
+    {
+      "path": "engine_v64/webinar_prior_data.py",
+      "bytes": 192227,
+      "sha256": "38cdb9df01a9fab4dc8930a4c1ed8456d16d9085629dd23986da8fc28f48b99e"
+    },
+    {
+      "path": "engine_v64/webinar_priors.py",
+      "bytes": 20316,
+      "sha256": "f9318cb16d95bda6439fcf5168747905b5d173b18a1d30931616a41252eef8c7"
+    },
+    {
+      "path": "engine_v68/LICENSE_Kumo-Tabular.txt",
+      "bytes": 2693,
+      "sha256": "44b43ed7b8e0f987dc5e90fb6cb4b901eccf0b14dc9f17a9033951603851d37d"
+    },
+    {
+      "path": "engine_v68/LICENSE_TabPFN-3.5.txt",
+      "bytes": 16905,
+      "sha256": "9570fdd687bb76ed45499412ad57d6ba949848e6d731f1242572bb57f2f73ae1"
+    },
+    {
+      "path": "engine_v68/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "engine_v68/anchor_transition.py",
+      "bytes": 3487,
+      "sha256": "aa42ad4cbad2f8ab3331232f004b4f765df62b217b2edaf7c07a4e52b583251a"
+    },
+    {
+      "path": "engine_v68/base.py",
+      "bytes": 56899,
+      "sha256": "4262170b949ae2b12801ad03032652ad9424566502f23b72eda46f116c49e3da"
+    },
+    {
+      "path": "engine_v68/chain_features.py",
+      "bytes": 33828,
+      "sha256": "959f8ad4db92930d588396c849f6f4b617b63eaa1a70032270df26197bebabe3"
+    },
+    {
+      "path": "engine_v68/country_marginals.json",
+      "bytes": 70936,
+      "sha256": "9c143f27a1c15d6dd994bee364a0a0890174ab0f7e786ada0a94829aea55f2ce"
+    },
+    {
+      "path": "engine_v68/cross_round.py",
+      "bytes": 39725,
+      "sha256": "8bf017f34a1b3a3d1476b86d7fb80dbf964a30901c5cae9c09493ab97663ede4"
+    },
+    {
+      "path": "engine_v68/finite_pop_raking.py",
+      "bytes": 16785,
+      "sha256": "b63c9871ed8d36e1d1baf6c509cfbe364b263799dbdd4ca45145ad88c4e10022"
+    },
+    {
+      "path": "engine_v68/full_cell_eb.py",
+      "bytes": 35715,
+      "sha256": "7e0800f81e8fc8b2844f1875488c989ca84d023c061081a8f5f04d5fdb6122d6"
+    },
+    {
+      "path": "engine_v68/gate_decomposition.py",
+      "bytes": 7509,
+      "sha256": "e17b6800a00e500d366d51e9e58123808ab1bcc0aedfbe78223a593f662bde7c"
+    },
+    {
+      "path": "engine_v68/given_crosses.py",
+      "bytes": 2960,
+      "sha256": "8976921ec384c60f2f7d1ae23f43bd8d456d02a2760f94682c18b2de7ecef8ff"
+    },
+    {
+      "path": "engine_v68/gpu.py",
+      "bytes": 16266,
+      "sha256": "74c93738a30079190814f459b6de2d1342baf5c09584d1c692f6fa7ca2daaf57"
+    },
+    {
+      "path": "engine_v68/high_order_tables.py",
+      "bytes": 3558,
+      "sha256": "45db81dc7df05932237cbe18f217f6b74bd70faf429449c1a8741742ae5a5d4d"
+    },
+    {
+      "path": "engine_v68/joint_targets.py",
+      "bytes": 1978,
+      "sha256": "734f76b9fb4573aad61083558c3c69825ce15ab33ae06b8ce9b6f7bd5e8dc2bd"
+    },
+    {
+      "path": "engine_v68/latent_profiles.py",
+      "bytes": 23206,
+      "sha256": "e0fcf4c036ee7cdd969479b7c5be74b573ea5ade98a203b2e4969d9da7096c6c"
+    },
+    {
+      "path": "engine_v68/main.py",
+      "bytes": 99005,
+      "sha256": "496fd474e95ea1b0514aa95c4a0b91950e420c4aa5423cce2ab1adc5181c9b8d"
+    },
+    {
+      "path": "engine_v68/model_config.py",
+      "bytes": 54,
+      "sha256": "c04231a2db6b02268882548261df8a83dfad6d262318eea4e4edd4e17bbc7a07"
+    },
+    {
+      "path": "engine_v68/paired_transition.py",
+      "bytes": 17767,
+      "sha256": "210015f0a2a5a61020d0efc757f93989236b3d34d9f689b1f84ba42ac14b33e8"
+    },
+    {
+      "path": "engine_v68/propagate_structural_gates.py",
+      "bytes": 43443,
+      "sha256": "a2597f45d14711f136c8fd17b8a7e9387d4856972113597c8ee9c66bd13709ae"
+    },
+    {
+      "path": "engine_v68/rao_blackwell.py",
+      "bytes": 2077,
+      "sha256": "d37efbc4059af5ea6957953b99528472127b426328a73397e5c15792b0cd51e8"
+    },
+    {
+      "path": "engine_v68/rb_cell_eb.py",
+      "bytes": 8771,
+      "sha256": "1ca61523a8491c8d2a73f3e26782b1c6d3d174cdf8ddae36c3b64c4584eb4d6b"
+    },
+    {
+      "path": "engine_v68/stack_active.py",
+      "bytes": 2679,
+      "sha256": "ea30aa545367abb7b112bb52158db97de2c7950c31974c0d75bdaf0accba2ac0"
+    },
+    {
+      "path": "engine_v68/stratified_kernel_prior.py",
+      "bytes": 21550,
+      "sha256": "a4f6e77837df08504413051a3be21c27c81cb6300ddfd22d91316597e6a35221"
+    },
+    {
+      "path": "engine_v68/survey_prior_data.py",
+      "bytes": 183920,
+      "sha256": "93233bbf94781dc19a11e885665d566b546db2c174d090655e3da3670d2c19c2"
+    },
+    {
+      "path": "engine_v68/survey_priors.py",
+      "bytes": 35409,
+      "sha256": "6d26a17ccc5131114d0aa4a1c556ce7c51f715969d87aaf40e97bf99fdcc0e2f"
+    },
+    {
+      "path": "engine_v68/tracer_followup.py",
+      "bytes": 37089,
+      "sha256": "763e1b572623dfb4161db417a36244cc24cd51b930bdf5a23dc643995840b782"
+    },
+    {
+      "path": "engine_v68/v68_config.py",
+      "bytes": 2877,
+      "sha256": "256accda513c741a79ce96c59f1d7d4dbc3857d0b4f0f5ad2319fdd1039ba25a"
+    },
+    {
+      "path": "engine_v68/wb_fast.py",
+      "bytes": 2998,
+      "sha256": "cf60cf2bf526e236c44d38814f33ed30761e839eeaa985b42ab6b2dcb8c9bd6c"
+    },
+    {
+      "path": "engine_v68/wb_lca.py",
+      "bytes": 40819,
+      "sha256": "5f8ba233b8532e29a0e1622b0cb1a97602fdb9015827c5f1570109919917e3da"
+    },
+    {
+      "path": "engine_v68/wb_multitask.py",
+      "bytes": 7194,
+      "sha256": "14dd754970b735407113a3b06bc25d5feb8ecc4482b60e11844765bfe5880855"
+    },
+    {
+      "path": "engine_v68/wb_multitask_legacy.py",
+      "bytes": 4737,
+      "sha256": "64675352d73fd8e69f2c8213942caf2f81351f8f286cd1f6ce7c98fa4446d9c5"
+    },
+    {
+      "path": "engine_v68/wb_psychometrics.py",
+      "bytes": 10633,
+      "sha256": "1fa217e69a891ab89c28238ebd4944408cb0b0d3fd2a69363075e7deac7cc0bc"
+    },
+    {
+      "path": "engine_v68/wb_rct.py",
+      "bytes": 6768,
+      "sha256": "c6cf72a782ebbf71e1c9592e8072cde5ff4c806df516eecdda72f364dbbd449f"
+    },
+    {
+      "path": "engine_v68/wb_scale_data.py",
+      "bytes": 1110,
+      "sha256": "1820b8e441c1780c21e2d01b5eef0dc1d7c721949d62100fab888b5fd5b57877"
+    },
+    {
+      "path": "engine_v68/wb_stages.py",
+      "bytes": 4553,
+      "sha256": "7146436552ce0dcd43e5191a61fc280d1fc2be48faaa73581d7e2725387c9e82"
+    },
+    {
+      "path": "engine_v68/wb_trait_effects.py",
+      "bytes": 32249,
+      "sha256": "19c62315fcfae66205d48ad6daec84ceb83fc118c4f3f9315e99244a587ba57e"
+    },
+    {
+      "path": "engine_v68/webinar_prior_data.py",
+      "bytes": 192227,
+      "sha256": "38cdb9df01a9fab4dc8930a4c1ed8456d16d9085629dd23986da8fc28f48b99e"
+    },
+    {
+      "path": "engine_v68/webinar_priors.py",
+      "bytes": 20316,
+      "sha256": "f9318cb16d95bda6439fcf5168747905b5d173b18a1d30931616a41252eef8c7"
+    },
+    {
+      "path": "engine_v69/LICENSE_Kumo-Tabular.txt",
+      "bytes": 2693,
+      "sha256": "44b43ed7b8e0f987dc5e90fb6cb4b901eccf0b14dc9f17a9033951603851d37d"
+    },
+    {
+      "path": "engine_v69/LICENSE_TabPFN-3.5.txt",
+      "bytes": 16905,
+      "sha256": "9570fdd687bb76ed45499412ad57d6ba949848e6d731f1242572bb57f2f73ae1"
+    },
+    {
+      "path": "engine_v69/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "engine_v69/anchor_transition.py",
+      "bytes": 3487,
+      "sha256": "aa42ad4cbad2f8ab3331232f004b4f765df62b217b2edaf7c07a4e52b583251a"
+    },
+    {
+      "path": "engine_v69/base.py",
+      "bytes": 56899,
+      "sha256": "4262170b949ae2b12801ad03032652ad9424566502f23b72eda46f116c49e3da"
+    },
+    {
+      "path": "engine_v69/chain_features.py",
+      "bytes": 35299,
+      "sha256": "70bb0bc49a5c5c8675b0d7bde2aecfde4a144117a23219bc2a30007e8754649e"
+    },
+    {
+      "path": "engine_v69/country_marginals.json",
+      "bytes": 70936,
+      "sha256": "9c143f27a1c15d6dd994bee364a0a0890174ab0f7e786ada0a94829aea55f2ce"
+    },
+    {
+      "path": "engine_v69/cross_round.py",
+      "bytes": 39725,
+      "sha256": "8bf017f34a1b3a3d1476b86d7fb80dbf964a30901c5cae9c09493ab97663ede4"
+    },
+    {
+      "path": "engine_v69/finite_pop_raking.py",
+      "bytes": 16654,
+      "sha256": "22bd3fb5d0cc9331beeeeb22f2e5d1b8b555d32c0d4fbfc75488d6f582568b13"
+    },
+    {
+      "path": "engine_v69/floor_fill.py",
+      "bytes": 3388,
+      "sha256": "386032a4b0ca382d7d9b1ff2f75ae8227787bb131e20699ed991ef50333ed2df"
+    },
+    {
+      "path": "engine_v69/full_cell_eb.py",
+      "bytes": 35715,
+      "sha256": "7e0800f81e8fc8b2844f1875488c989ca84d023c061081a8f5f04d5fdb6122d6"
+    },
+    {
+      "path": "engine_v69/gate_conservation.py",
+      "bytes": 2068,
+      "sha256": "c33145095d4c1582170bef6c62a1f119552d52ae87dbab3b003e975b4ec754a7"
+    },
+    {
+      "path": "engine_v69/gate_decomposition.py",
+      "bytes": 7234,
+      "sha256": "80bb4b4a2f90abe2a37bdf4f62541db042b77a64e9a2b96ff844d158ff2c18d9"
+    },
+    {
+      "path": "engine_v69/given_crosses.py",
+      "bytes": 2960,
+      "sha256": "8976921ec384c60f2f7d1ae23f43bd8d456d02a2760f94682c18b2de7ecef8ff"
+    },
+    {
+      "path": "engine_v69/gpu.py",
+      "bytes": 17337,
+      "sha256": "b223edb026cf2f98e0cd7d636246edd2142485c291cc25dc355c530455f985cd"
+    },
+    {
+      "path": "engine_v69/high_order_tables.py",
+      "bytes": 3558,
+      "sha256": "45db81dc7df05932237cbe18f217f6b74bd70faf429449c1a8741742ae5a5d4d"
+    },
+    {
+      "path": "engine_v69/irt_gh81.py",
+      "bytes": 9185,
+      "sha256": "b599894afefc1f5db8382cb9b9798852c872b8050925f2a889585478d3d1f240"
+    },
+    {
+      "path": "engine_v69/joint_targets.py",
+      "bytes": 1978,
+      "sha256": "734f76b9fb4573aad61083558c3c69825ce15ab33ae06b8ce9b6f7bd5e8dc2bd"
+    },
+    {
+      "path": "engine_v69/latent_profiles.py",
+      "bytes": 23206,
+      "sha256": "e0fcf4c036ee7cdd969479b7c5be74b573ea5ade98a203b2e4969d9da7096c6c"
+    },
+    {
+      "path": "engine_v69/main.py",
+      "bytes": 108944,
+      "sha256": "a29a76fb602264cfd9c4c0f911f5d963b4adf70f25457e2a8c9de1f440b32a5b"
+    },
+    {
+      "path": "engine_v69/model_config.py",
+      "bytes": 54,
+      "sha256": "c04231a2db6b02268882548261df8a83dfad6d262318eea4e4edd4e17bbc7a07"
+    },
+    {
+      "path": "engine_v69/paired_transition.py",
+      "bytes": 10327,
+      "sha256": "5ceb7478d1ea8697da412a5206c80dec99787c788fe5aa65506514f515060a93"
+    },
+    {
+      "path": "engine_v69/post_orthogonal.py",
+      "bytes": 21215,
+      "sha256": "6206a1052ea38ae631376a484b1ac8175a6d9d66652317a77ef6f7e76892369b"
+    },
+    {
+      "path": "engine_v69/propagate_structural_gates.py",
+      "bytes": 584820,
+      "sha256": "395c71a2d9ec2fffeabe096e40194f255ab512db69a42ea8eb5dd6149342b6ec"
+    },
+    {
+      "path": "engine_v69/pyp_empirical_bayes.py",
+      "bytes": 7143,
+      "sha256": "19503ec0206bd6c35aafe36f80aaf516344ace3a1d05d0e3b826a0c9c7ce970e"
+    },
+    {
+      "path": "engine_v69/rao_blackwell.py",
+      "bytes": 2077,
+      "sha256": "d37efbc4059af5ea6957953b99528472127b426328a73397e5c15792b0cd51e8"
+    },
+    {
+      "path": "engine_v69/rb_cell_eb.py",
+      "bytes": 8771,
+      "sha256": "1ca61523a8491c8d2a73f3e26782b1c6d3d174cdf8ddae36c3b64c4584eb4d6b"
+    },
+    {
+      "path": "engine_v69/stratified_kernel_prior.py",
+      "bytes": 21550,
+      "sha256": "a4f6e77837df08504413051a3be21c27c81cb6300ddfd22d91316597e6a35221"
+    },
+    {
+      "path": "engine_v69/survey_prior_data.py",
+      "bytes": 183920,
+      "sha256": "93233bbf94781dc19a11e885665d566b546db2c174d090655e3da3670d2c19c2"
+    },
+    {
+      "path": "engine_v69/survey_priors.py",
+      "bytes": 35409,
+      "sha256": "6d26a17ccc5131114d0aa4a1c556ce7c51f715969d87aaf40e97bf99fdcc0e2f"
+    },
+    {
+      "path": "engine_v69/tracer_followup.py",
+      "bytes": 32304,
+      "sha256": "45da872931a6ada934158985ba16415b56bb02d2eef5f03e19b5b1c9b906bd6f"
+    },
+    {
+      "path": "engine_v69/unicef_copula_eb.py",
+      "bytes": 41992,
+      "sha256": "4b773a63ce393902dcb23666354119ff29346d09336d0b3badbac2639892e07e"
+    },
+    {
+      "path": "engine_v69/unicef_gate_coupling.py",
+      "bytes": 3291,
+      "sha256": "243bd50ed66d2269da174636fb7533b0dc0c6573fae188ee75d668fe2f7efe5c"
+    },
+    {
+      "path": "engine_v69/unicef_hierarchy.py",
+      "bytes": 14063,
+      "sha256": "d924c323bd4670d1aed5ec6eaffa491a99014fcd5ff9f493087dccbfb6b4fbc3"
+    },
+    {
+      "path": "engine_v69/unicef_lca.py",
+      "bytes": 48011,
+      "sha256": "acd79d996a09fbfcaf494b775098139c910b803a9c568585233cd47bdc828890"
+    },
+    {
+      "path": "engine_v69/unicef_residual_population.py",
+      "bytes": 4713,
+      "sha256": "a47ad60dbcd69c41d958918a7676b6eac0a0a017287ce23f5a46e0d6afb53de3"
+    },
+    {
+      "path": "engine_v69/v69_config.py",
+      "bytes": 117,
+      "sha256": "c680d1ce9cff8136bbb855291d966cbe65ce65c2f5e459634a8eb50fefa7275c"
+    },
+    {
+      "path": "engine_v69/wb_fast.py",
+      "bytes": 2998,
+      "sha256": "cf60cf2bf526e236c44d38814f33ed30761e839eeaa985b42ab6b2dcb8c9bd6c"
+    },
+    {
+      "path": "engine_v69/wb_psychometrics.py",
+      "bytes": 7661,
+      "sha256": "afd8a4cee53d0507fb0ff39533b807cc0535818ab66e7f89b48e8b356dea162b"
+    },
+    {
+      "path": "engine_v69/wb_scale_data.py",
+      "bytes": 1110,
+      "sha256": "1820b8e441c1780c21e2d01b5eef0dc1d7c721949d62100fab888b5fd5b57877"
+    },
+    {
+      "path": "engine_v69/webinar_prior_data.py",
+      "bytes": 192227,
+      "sha256": "38cdb9df01a9fab4dc8930a4c1ed8456d16d9085629dd23986da8fc28f48b99e"
+    },
+    {
+      "path": "engine_v69/webinar_priors.py",
+      "bytes": 20316,
+      "sha256": "f9318cb16d95bda6439fcf5168747905b5d173b18a1d30931616a41252eef8c7"
+    },
+    {
+      "path": "final_config.py",
+      "bytes": 312,
+      "sha256": "c1566da81b34340ca59b68576e5a9de7586b567b57bd72eda435d5b679f3e2d9"
+    },
+    {
+      "path": "finite_pop_raking.py",
+      "bytes": 16602,
+      "sha256": "cbbd88a2ab5b49624efce0c90843f6a9492cfdd787004e7239dc098e4c60f3a9"
+    },
+    {
+      "path": "full_cell_eb.py",
+      "bytes": 35711,
+      "sha256": "da00d414c66a6a359db7a94866769de6b62e7dc1a0cfa9f95cb9532d883b6efc"
+    },
+    {
+      "path": "gate_decomposition.py",
+      "bytes": 7221,
+      "sha256": "0b7f4a19b935184351d11e92e060579c540844d32467f8ed4a5fd123ee71a36a"
+    },
+    {
+      "path": "given_crosses.py",
+      "bytes": 2960,
+      "sha256": "8976921ec384c60f2f7d1ae23f43bd8d456d02a2760f94682c18b2de7ecef8ff"
+    },
+    {
+      "path": "gpu.py",
+      "bytes": 17442,
+      "sha256": "cf6816c5a3867f8ca16214ef6777474880d8592c8116aa86198a8e17fa92730a"
+    },
+    {
+      "path": "high_order_tables.py",
+      "bytes": 3558,
+      "sha256": "45db81dc7df05932237cbe18f217f6b74bd70faf429449c1a8741742ae5a5d4d"
+    },
+    {
+      "path": "irt_gh81.py",
+      "bytes": 9184,
+      "sha256": "d456aa50343c5c77362907a5d132c3b4a3ba3a6fd21ecdae44e06a6e0ea9689a"
+    },
+    {
+      "path": "joint_targets.py",
+      "bytes": 1971,
+      "sha256": "3816a37ca84d3fd5a173ec393bc99040e7726de5515fa88ffc771f7067287c34"
+    },
+    {
+      "path": "latent_profiles.py",
+      "bytes": 23205,
+      "sha256": "c2dc28cdc6bb456736f1b5e0cd1ac191c9d0613e5e41a8f7cc36c89c18d74129"
+    },
+    {
+      "path": "main.py",
+      "bytes": 80637,
+      "sha256": "c15c18f14999c9f6c3c594e3ce97e1b1f31805dee9dda0525eb394106d0b315b"
+    },
+    {
+      "path": "model_config.py",
+      "bytes": 54,
+      "sha256": "c04231a2db6b02268882548261df8a83dfad6d262318eea4e4edd4e17bbc7a07"
+    },
+    {
+      "path": "models.txt",
+      "bytes": 42,
+      "sha256": "ce29da5e2911ff72747fdf59359507f0fcb2581e0ca7421489262e9a7a997a52"
+    },
+    {
+      "path": "ortho_config.py",
+      "bytes": 6572,
+      "sha256": "0bdeb671fd4a0aee32acfff775c738f9e17b1071d2662dbfdc7b59d1c151af4c"
+    },
+    {
+      "path": "paired_transition.py",
+      "bytes": 10322,
+      "sha256": "7cf414f531743733d6fe16772784de58b09c2ee0a2aa99be3e32cf73edbc43e6"
+    },
+    {
+      "path": "post_orthogonal.py",
+      "bytes": 20949,
+      "sha256": "956bb55e92ca7f90b2e090d04fe2c12426a446ae01c02a6fc750ef81b53906b2"
+    },
+    {
+      "path": "propagate_structural_gates.py",
+      "bytes": 584819,
+      "sha256": "319357b3b674b34f7e00de1916aac773620d5ef572091d01d66c74ce1437653f"
+    },
+    {
+      "path": "rao_blackwell.py",
+      "bytes": 2077,
+      "sha256": "d37efbc4059af5ea6957953b99528472127b426328a73397e5c15792b0cd51e8"
+    },
+    {
+      "path": "rb_cell_eb.py",
+      "bytes": 8769,
+      "sha256": "b9b7b129227b8d42358a4c1ce66795e54faa1804bb8db133c69e04a45640ed1b"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 228,
+      "sha256": "20549be10bf700858eb950d7b9d87862a4f1e96c800b3b94dd1c1c236814c133"
+    },
+    {
+      "path": "stratified_kernel_prior.py",
+      "bytes": 21549,
+      "sha256": "e7927d365524fa5b12454178d185853c032fd8faab98163f241e6dbefe07b533"
+    },
+    {
+      "path": "survey_prior_data.py",
+      "bytes": 183920,
+      "sha256": "93233bbf94781dc19a11e885665d566b546db2c174d090655e3da3670d2c19c2"
+    },
+    {
+      "path": "survey_priors.py",
+      "bytes": 35406,
+      "sha256": "553d89cf489302ce261d6c0195af6158ce657b1cf990e146636d30d2ce830851"
+    },
+    {
+      "path": "tracer_followup.py",
+      "bytes": 32300,
+      "sha256": "d5f3e961590e13198021e8e975eee54b48834489ed32a3b0fd4cb1da2cbee350"
+    },
+    {
+      "path": "wb_psychometrics.py",
+      "bytes": 7659,
+      "sha256": "801c268c9df050a202df67643720306a18945f487d02e6a8a9be768ea762c68c"
+    },
+    {
+      "path": "wb_scale_data.py",
+      "bytes": 1110,
+      "sha256": "1820b8e441c1780c21e2d01b5eef0dc1d7c721949d62100fab888b5fd5b57877"
+    },
+    {
+      "path": "webinar_prior_data.py",
+      "bytes": 192227,
+      "sha256": "38cdb9df01a9fab4dc8930a4c1ed8456d16d9085629dd23986da8fc28f48b99e"
+    },
+    {
+      "path": "webinar_priors.py",
+      "bytes": 20313,
+      "sha256": "b16ac835cc56bab33a10ed8626493aa3bc7fe568bed1631034d9a67fc55dcf4a"
+    }
+  ]
+}
