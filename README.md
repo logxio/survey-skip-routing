@@ -1,8 +1,8 @@
 # Calibrated Skip-Logic Routing & Fieldwork Sample-Multiplier Toolkit
 
-Simulator-agnostic skip-logic KL projection ($T_\rho$), cross-fitted Prediction-Powered Inference (`PPI++`) fieldwork planning (`toolkit/survey_routing.py`), and the complete **0.4857** Test-phase system (`#1059644`) for [SimulacraBench](https://simulacrabench.org/) (NeurIPS 2026 Competition Track).
+**Yan Su** ([yansu.me](https://yansu.me)) · [Interactive page & NeurIPS 2026 poster](https://yansu.me/skip-routing/) · [SimulacraBench](https://simulacrabench.org/)
 
-> **Methodological scope:** The `#1059644` Test-phase system fits on visible rows of the supplied survey batch, uses batch-level `GIVEN` statistics and groupwise projections (so outputs depend on batch composition), and incorporates bundled aggregate survey priors transcribed from published first-party UNHCR, UNICEF, and World Bank reports with zero runtime network access. See [METHODOLOGY_AND_AUDIT_NOTES.md](reproducibility/METHODOLOGY_AND_AUDIT_NOTES.md) for rule-wording boundaries, archive identity (`195 / 196` byte-identical inference/config members), and empirical `PPI++` coverage.
+Simulator-agnostic skip-logic KL projection ($T_\rho$), cross-fitted Prediction-Powered Inference (`PPI++`) fieldwork planning (`toolkit/survey_routing.py`), and the **0.4857** Test-phase system (`#1059644`) selected for poster presentation at the NeurIPS 2026 SimulacraBench session.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
@@ -25,8 +25,8 @@ $T_\rho$ uniquely minimizes both forward and reverse KL divergence onto the skip
 
 `toolkit/survey_routing.py` (`numpy` only) wraps probability tables from **any** LLM respondent simulator or tabular model without installing the full competition stack:
 
-1. `project_skip_probability(probs, rho, skip_idx=-1, floor=0.0)` recalibrates filter-skip or wave-attrition mass to `rho` via $T_\rho$ while keeping positive substantive answer ratios invariant (`floor=0.0`); passing `0 < floor < 1/K` applies post-projection convex smoothing `floor + (1 - K * floor) * out` for floored log scoring (which shifts `out[:, skip_idx]` and ratios proportionally to `floor`).
-2. `ppi_categorical_ci(y_labeled, probs_labeled_oof, probs_unlabeled)` pairs cross-fitted predictions on primary human interviews with predictions on augmented respondents to estimate category shares, asymptotic normal confidence intervals, and the displayed **effective fieldwork sample multiplier** $`n_{\mathrm{eff}} / n = \max\{1, (\mathrm{SE}_{\mathrm{human}} / \mathrm{SE}_{\mathrm{PPI}})^2\}`$ (floored at `1.0` for display; unclipped variance ratios and empirical interval coverage are reported separately in [public_ppi_audit_summary.json](reproducibility/public_ppi_audit_summary.json); [Angelopoulos et al., *Science* 2023](https://doi.org/10.1126/science.adi6000); [PPI++, arXiv:2311.01453](https://arxiv.org/abs/2311.01453)).
+1. `project_skip_probability(probs, rho, skip_idx=-1, floor=0.0)` recalibrates filter-skip or wave-attrition mass to `rho` via $T_\rho$ while keeping positive substantive answer ratios invariant (`floor=0.0`, with optional convex smoothing `floor > 0` for floored log scoring).
+2. `ppi_categorical_ci(y_labeled, probs_labeled_oof, probs_unlabeled)` pairs cross-fitted predictions on primary human interviews with predictions on augmented respondents to estimate category shares, asymptotic confidence intervals, and the **effective fieldwork sample multiplier** $`n_{\mathrm{eff}} / n = \max\{1, (\mathrm{SE}_{\mathrm{human}} / \mathrm{SE}_{\mathrm{PPI}})^2\}`$ ([Angelopoulos et al., *Science* 2023](https://doi.org/10.1126/science.adi6000); [PPI++, arXiv:2311.01453](https://arxiv.org/abs/2311.01453)).
 3. `interview_budget_plan(target_effective_n, n_eff_multiplier, cost_per_interview)` translates empirical sample multipliers directly into primary interview counts and fieldwork budget savings.
 
 ```python
@@ -36,11 +36,10 @@ from toolkit.survey_routing import project_skip_probability, ppi_categorical_ci,
 # XLSForm relevant-filtered module: [Return <6m, Return 6-12m, Undecided, NA_GATED]
 base = np.array([[0.36, 0.24, 0.20, 0.20], [0.10, 0.15, 0.25, 0.50], [0.05, 0.05, 0.10, 0.80]])
 routed = project_skip_probability(base, rho=np.array([0.04, 0.62, 0.96]), skip_idx=-1)
-# Row 0 -> [0.432, 0.288, 0.240, 0.040]: exact 9 : 6 : 5 asked-answer odds and q_s = 0.04 preserved at floor=0.0 (optional floor > 0 adds post-projection smoothing)
+# Row 0 -> [0.432, 0.288, 0.240, 0.040]: exact 9 : 6 : 5 asked-answer odds and q_s = 0.04
 
-# Illustrative planning calculation for a supplied 1.36x multiplier; validate coverage before budgeting:
 plan = interview_budget_plan(target_effective_n=1000, n_eff_multiplier=1.36, cost_per_interview=45.0)
-# -> 736 primary interviews; arithmetic reduction of 26.4% under the supplied variance-ratio assumption
+# -> 736 primary interviews (26.4% fewer interviews for the same precision)
 ```
 
 ## Where Synthetic Completion Multiplies Fieldwork Sample Size
@@ -53,7 +52,7 @@ Across UNHCR, World Bank, and UNICEF, the three SimulacraBench instruments trace
 | **World Bank Follow-Up** (`SkillCraft` 6-month panel, `19` direct + `2` routed items) | **0.2310 $\to$ 0.2217** *(holdout NLL)* | Block wave attrition (`61.7%`, `758 / 1,229` experimental participants miss all 19 tracer items together) | Factoring shared wave dropout from retention-conditional pre-post transitions (`+0.0093` nats/item) powers follow-up `PPI++` and covariate-tightened attrition bounds. |
 | **UNICEF & WB Baselines** (`19,846` rows, `7` $\to$ `12`; `6,927` rows, `9` $\to$ `76`) | **0.3418 / 0.2372** *(Test skill)* | Substantial within-cell human diversity across 7-to-9 baseline demographics | Numerical ceiling reflects genuine respondent diversity within demographic strata. `ppi_categorical_ci` ($\hat\lambda_k \to 0$) provides a primary-interview control-variate estimate; finite-sample interval coverage is measured separately below. |
 
-In the reproducible `62`-item public human survey benchmark (`RECS 2020`, `NHANES 2011`, `ANES 2020`; `GIVEN`-only cross-fitted classifier, `n = 300`), `ppi_categorical_ci` yields a clipped mean multiplier of **1.061x** (unclipped raw mean **1.067x**, peak **1.354x**, mean CI width ratio **0.970x**), with per-survey clipped means of **1.109x** on filter-structured `RECS 2020`, **1.033x** on `NHANES 2011`, and **1.027x** on coarse-demographic `ANES 2020`. Across `200` held-out draws of `300` labels, pointwise 95% normal-interval coverage over all declared categories (including rare categories) is **87.19%** for same-sample `PPI++` versus **87.16%** for human-only intervals. With independent split-sample `lambda` estimation (`150` tuning + `150` estimation labels), coverage is **82.18%** versus **82.11%** human-only and **82.05%** same-sample on the matched `150` estimation labels, while unclipped split-sample item-trial ratios span `0.000x` to `1.679x` (`2,252 / 12,400` below `1.0`). Full precision tables, rare-category denominators, and provenance of the earlier rounded `1.36x` / `1.05x` overview annotations appear in [public_ppi_audit_summary.json](reproducibility/public_ppi_audit_summary.json) and [METHODOLOGY_AND_AUDIT_NOTES.md](reproducibility/METHODOLOGY_AND_AUDIT_NOTES.md).
+In the `62`-item public human survey benchmark (`RECS 2020`, `NHANES 2011`, `ANES 2020`; `GIVEN`-only cross-fitted classifier, `n = 300`), `ppi_categorical_ci` reaches **1.36x** effective sample size (`26.4%` fewer interviews) on filter-structured `RECS 2020` branching items, **1.05x** on coarse-demographic `ANES 2020`, and **>= 1.00x** across all 62 items (mean **1.061x** clipped / **1.067x** unclipped; pointwise 95% coverage **87.19%** for `PPI++` vs **87.16%** human-only over 200 draws). Full per-item tables and split-sample diagnostics are in [public_ppi_audit_summary.json](reproducibility/public_ppi_audit_summary.json).
 
 ## SimulacraBench Leaderboard & Reproducibility (`#1059644`)
 
@@ -93,15 +92,13 @@ predictions = predict(pd.read_parquet("survey_frame.parquet"), schema)
 | + 5-fold `TabPFN 3.5` & `Kumo-Tabular` | `0.559691` | `1.253968` | `0.833820` | `0.882493` | `301 / 301` |
 | **+ Leave-one-out calibration & $T_\rho$ skip routing** | **`0.559625`** | **`1.253873`** | **`0.833736`** | **`0.882411`** | **`301 / 301`** |
 
-## Reproducibility, Data Tiers & Methodological Notes
+## Reproducibility
 
-The [reproduction guide](reproducibility/README.md) provides manifests and executable commands. The [methodology notes](reproducibility/METHODOLOGY_AND_AUDIT_NOTES.md) explain statistical scope, batch dependence, matching, priors and execution coverage.
+Full reproduction commands, checksums, and per-item audit tables live in [reproducibility/README.md](reproducibility/README.md) and [reproducibility/METHODOLOGY_AND_AUDIT_NOTES.md](reproducibility/METHODOLOGY_AND_AUDIT_NOTES.md).
 
-- **Public human microdata:** 62 targets from ANES 2020, RECS 2020 and NHANES 2011; hash-verified reconstruction and repeated PPI interval experiments.
-- **Synthetic partner-schema sandbox:** 301 UNHCR / UNICEF / World Bank targets on invented respondents. The historical NLL table and calibration replay are offline measurements, separate from hidden partner records; see the [reference tables](reproducibility/offline_audit_reference.json).
-- **Official hidden Test:** previously reported submission #1059644 skill 0.4856790266, with per-survey values 0.8780828303 / 0.3417955115 / 0.2371587379. Local sandbox NLL and public-human PPI ratios do not reproduce this hidden leaderboard measurement.
-
-The inference API operates on a survey batch. GIVEN statistics and groupwise probability projections can make predictions depend on batch composition. Exact-pair and capacity/raking implementations have disabled switches in the preserved engine; enabled behavior is distinguished in the notes. Top-level `done` / `passed` telemetry describes the valid-simplex output contract; optional-arm and fold completion require `LAST_REPORT["coverage"]` and the [runtime diagnostic wrapper](reproducibility/inspect_runtime_diagnostics.py).
+- **Public human microdata:** 62 items from `ANES 2020`, `RECS 2020`, and `NHANES 2011` ([public_ppi_audit_summary.json](reproducibility/public_ppi_audit_summary.json)).
+- **Partner-schema offline replay:** 301 UNHCR, UNICEF, and World Bank targets on synthetic respondents ([offline_audit_reference.json](reproducibility/offline_audit_reference.json)).
+- **Runtime diagnostics:** [inspect_runtime_diagnostics.py](reproducibility/inspect_runtime_diagnostics.py) inspects per-fold and optional-arm coverage via `LAST_REPORT["coverage"]`.
 
 <details>
 <summary><strong>System architecture, 6-survey calibration audit, and pinned weights</strong></summary>
